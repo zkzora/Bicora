@@ -1,62 +1,62 @@
 [
   {
     "slug": "zest",
-    "computedAt": "2026-12-17T22:17:53.980Z",
+    "computedAt": "2026-12-18T05:38:26.870Z",
     "methodologyVersion": "1.0.0",
-    "overall": 61,
+    "overall": 60,
     "band": "Moderate",
     "components": [
       {
         "key": "liquidity",
         "label": "Liquidity Health",
         "weight": 0.3,
-        "score": 51.3,
+        "score": 50.4,
         "factors": [
           {
             "key": "depth",
             "label": "Liquidity depth (TVL)",
-            "value": "$30.5M",
-            "raw": 30548557.54954,
-            "score": 62.1,
+            "value": "$29.9M",
+            "raw": 29867405.39485,
+            "score": 61.9,
             "weight": 0.5,
-            "explanation": "Mid-sized liquidity ($30.5M): adequate for normal flows, thinner under stress."
+            "explanation": "Mid-sized liquidity ($29.9M): adequate for normal flows, thinner under stress."
           },
           {
             "key": "trend30d",
             "label": "30-day TVL trend",
-            "value": "-24.1%",
-            "raw": -0.24144079345761832,
-            "score": 25.9,
+            "value": "-26.9%",
+            "raw": -0.2691528526754547,
+            "score": 23.1,
             "weight": 0.25,
-            "explanation": "TVL declined −24.1% over 30 days, signalling capital leaving."
+            "explanation": "TVL declined −26.9% over 30 days, signalling capital leaving."
           },
           {
             "key": "stability",
             "label": "30-day stability (drawdown, volatility)",
-            "value": "dd 27.6% · vol 3.4%/d",
-            "raw": 0.2756795248292937,
-            "score": 55.2,
+            "value": "dd 28.6% · vol 3.4%/d",
+            "raw": 0.2858118010575276,
+            "score": 54.6,
             "weight": 0.25,
-            "explanation": "A 28% drawdown inside 30 days shows unstable capital."
+            "explanation": "A 29% drawdown inside 30 days shows unstable capital."
           }
         ],
         "note": "1 daily point(s) below 5% of the 90-day median were excluded as adapter outliers.",
-        "explanation": "Mid-sized liquidity ($30.5M): adequate for normal flows, thinner under stress. TVL declined −24.1% over 30 days, signalling capital leaving. A 28% drawdown inside 30 days shows unstable capital."
+        "explanation": "Mid-sized liquidity ($29.9M): adequate for normal flows, thinner under stress. TVL declined −26.9% over 30 days, signalling capital leaving. A 29% drawdown inside 30 days shows unstable capital."
       },
       {
         "key": "activity",
         "label": "Protocol Activity",
         "weight": 0.25,
-        "score": 11.6,
+        "score": 11,
         "factors": [
           {
             "key": "tx7d",
             "label": "Transactions, 7 days",
-            "value": "22",
-            "raw": 22,
-            "score": 12.1,
+            "value": "21",
+            "raw": 21,
+            "score": 11.4,
             "weight": 0.4,
-            "explanation": "Only 22 transactions in 7 days on the tracked entry points: low direct usage."
+            "explanation": "Only 21 transactions in 7 days on the tracked entry points: low direct usage."
           },
           {
             "key": "senders7d",
@@ -70,35 +70,35 @@
           {
             "key": "trend7d",
             "label": "7-day transaction trend vs prior week",
-            "value": "-88.9%",
-            "raw": -0.8894472361809045,
+            "value": "-89.4%",
+            "raw": -0.8944723618090452,
             "score": 10,
             "weight": 0.15,
-            "explanation": "Weekly transactions down −88.9% versus the prior week."
+            "explanation": "Weekly transactions down −89.4% versus the prior week."
           },
           {
             "key": "success",
             "label": "Transaction success rate",
-            "value": "77.3%",
-            "raw": 0.7727272727272727,
-            "score": 19.4,
+            "value": "76.2%",
+            "raw": 0.7619047619047619,
+            "score": 16.5,
             "weight": 0.1,
-            "explanation": "23% of transactions failed, which can indicate liquidation bots, front-running or UX issues."
+            "explanation": "24% of transactions failed, which can indicate liquidation bots, front-running or UX issues."
           }
         ],
-        "explanation": "Only 22 transactions in 7 days on the tracked entry points: low direct usage. 8 distinct addresses interacted: activity is concentrated in few users. Weekly transactions down −88.9% versus the prior week. 23% of transactions failed, which can indicate liquidation bots, front-running or UX issues."
+        "explanation": "Only 21 transactions in 7 days on the tracked entry points: low direct usage. 8 distinct addresses interacted: activity is concentrated in few users. Weekly transactions down −89.4% versus the prior week. 24% of transactions failed, which can indicate liquidation bots, front-running or UX issues."
       },
       {
         "key": "collateral",
         "label": "Collateral Health",
         "weight": 0.25,
-        "score": 94.2,
+        "score": 94.1,
         "factors": [
           {
             "key": "utilization",
             "label": "Utilisation (borrowed / supplied)",
-            "value": "33.2%",
-            "raw": 0.33162848070718887,
+            "value": "33.1%",
+            "raw": 0.33138404813023997,
             "score": 100,
             "weight": 0.7,
             "explanation": "Utilisation of 33% leaves ample liquidity available for withdrawals."
@@ -106,9 +106,9 @@
           {
             "key": "utilTrend7d",
             "label": "Utilisation change, 7 days",
-            "value": "-0.4 pts",
-            "raw": -0.003621559540402497,
-            "score": 80.7,
+            "value": "-0.1 pts",
+            "raw": -0.001360538492034602,
+            "score": 80.3,
             "weight": 0.3,
             "explanation": "Utilisation is unchanged over 7 days."
           }
@@ -161,7 +161,7 @@
             "key": "age",
             "label": "Oldest tracked contract age",
             "value": "24 months",
-            "raw": 24.011139854282256,
+            "raw": 24.021190320895386,
             "score": 100,
             "weight": 0.15,
             "explanation": "Contracts have been live for 24 months."
@@ -198,7 +198,7 @@
   },
   {
     "slug": "stackingdao",
-    "computedAt": "2026-12-17T22:17:53.980Z",
+    "computedAt": "2026-12-18T05:38:26.870Z",
     "methodologyVersion": "1.0.0",
     "overall": 61,
     "band": "Moderate",
@@ -207,53 +207,53 @@
         "key": "liquidity",
         "label": "Liquidity Health",
         "weight": 0.3,
-        "score": 52.2,
+        "score": 50.8,
         "factors": [
           {
             "key": "depth",
             "label": "Liquidity depth (TVL)",
-            "value": "$46.1M",
-            "raw": 46081596.88686,
-            "score": 66.6,
+            "value": "$45.4M",
+            "raw": 45409482.96101,
+            "score": 66.4,
             "weight": 0.5,
-            "explanation": "Mid-sized liquidity ($46.1M): adequate for normal flows, thinner under stress."
+            "explanation": "Mid-sized liquidity ($45.4M): adequate for normal flows, thinner under stress."
           },
           {
             "key": "trend30d",
             "label": "30-day TVL trend",
-            "value": "-25.4%",
-            "raw": -0.25447807051794463,
-            "score": 24.6,
+            "value": "-28.8%",
+            "raw": -0.28842402098174846,
+            "score": 21.2,
             "weight": 0.25,
-            "explanation": "TVL declined −25.4% over 30 days, signalling capital leaving."
+            "explanation": "TVL declined −28.8% over 30 days, signalling capital leaving."
           },
           {
             "key": "stability",
             "label": "30-day stability (drawdown, volatility)",
-            "value": "dd 29.2% · vol 4.1%/d",
-            "raw": 0.29171059547913286,
-            "score": 51,
+            "value": "dd 31.3% · vol 4.1%/d",
+            "raw": 0.312719218355052,
+            "score": 49.3,
             "weight": 0.25,
-            "explanation": "A 29% drawdown inside 30 days shows unstable capital."
+            "explanation": "A 31% drawdown inside 30 days shows unstable capital."
           }
         ],
         "note": "8 daily point(s) below 5% of the 90-day median were excluded as adapter outliers.",
-        "explanation": "Mid-sized liquidity ($46.1M): adequate for normal flows, thinner under stress. TVL declined −25.4% over 30 days, signalling capital leaving. A 29% drawdown inside 30 days shows unstable capital."
+        "explanation": "Mid-sized liquidity ($45.4M): adequate for normal flows, thinner under stress. TVL declined −28.8% over 30 days, signalling capital leaving. A 31% drawdown inside 30 days shows unstable capital."
       },
       {
         "key": "activity",
         "label": "Protocol Activity",
         "weight": 0.25,
-        "score": 44.8,
+        "score": 45.2,
         "factors": [
           {
             "key": "tx7d",
             "label": "Transactions, 7 days",
-            "value": "157",
-            "raw": 157,
-            "score": 40,
+            "value": "159",
+            "raw": 159,
+            "score": 40.1,
             "weight": 0.4,
-            "explanation": "157 transactions in 7 days: moderate usage."
+            "explanation": "159 transactions in 7 days: moderate usage."
           },
           {
             "key": "senders7d",
@@ -267,23 +267,23 @@
           {
             "key": "trend7d",
             "label": "7-day transaction trend vs prior week",
-            "value": "-23.8%",
-            "raw": -0.23786407766990292,
-            "score": 40.2,
+            "value": "-20.9%",
+            "raw": -0.20895522388059706,
+            "score": 42.6,
             "weight": 0.15,
-            "explanation": "Weekly transactions stable (−23.8%) versus the prior week."
+            "explanation": "Weekly transactions stable (−20.9%) versus the prior week."
           },
           {
             "key": "success",
             "label": "Transaction success rate",
-            "value": "92.4%",
-            "raw": 0.9235668789808917,
-            "score": 69.4,
+            "value": "92.5%",
+            "raw": 0.9245283018867925,
+            "score": 69.8,
             "weight": 0.1,
             "explanation": "8% of transactions failed, which can indicate liquidation bots, front-running or UX issues."
           }
         ],
-        "explanation": "157 transactions in 7 days: moderate usage. 82 distinct addresses interacted: a modest user base. Weekly transactions stable (−23.8%) versus the prior week. 8% of transactions failed, which can indicate liquidation bots, front-running or UX issues."
+        "explanation": "159 transactions in 7 days: moderate usage. 82 distinct addresses interacted: a modest user base. Weekly transactions stable (−20.9%) versus the prior week. 8% of transactions failed, which can indicate liquidation bots, front-running or UX issues."
       },
       {
         "key": "collateral",
@@ -340,7 +340,7 @@
             "key": "age",
             "label": "Oldest tracked contract age",
             "value": "36 months",
-            "raw": 36.075767979358304,
+            "raw": 36.08581844635166,
             "score": 100,
             "weight": 0.15,
             "explanation": "Contracts have been live for 36 months."
@@ -377,7 +377,7 @@
   },
   {
     "slug": "granite",
-    "computedAt": "2026-12-17T22:17:53.980Z",
+    "computedAt": "2026-12-18T05:38:26.870Z",
     "methodologyVersion": "1.0.0",
     "overall": 50,
     "band": "Elevated",
@@ -386,25 +386,25 @@
         "key": "liquidity",
         "label": "Liquidity Health",
         "weight": 0.3,
-        "score": 54.9,
+        "score": 54.7,
         "factors": [
           {
             "key": "depth",
             "label": "Liquidity depth (TVL)",
             "value": "$5.7M",
-            "raw": 5738591.21948,
-            "score": 44,
+            "raw": 5703138.9524,
+            "score": 43.9,
             "weight": 0.5,
             "explanation": "Thin liquidity ($5.7M) limits exit capacity under stress."
           },
           {
             "key": "trend30d",
             "label": "30-day TVL trend",
-            "value": "-6.6%",
-            "raw": -0.06558451624311833,
-            "score": 53.5,
+            "value": "-7.1%",
+            "raw": -0.07052162587443077,
+            "score": 52.7,
             "weight": 0.25,
-            "explanation": "TVL was broadly flat over 30 days (−6.6%)."
+            "explanation": "TVL was broadly flat over 30 days (−7.1%)."
           },
           {
             "key": "stability",
@@ -416,7 +416,7 @@
             "explanation": "Moderate swings: 12% max drawdown in 30 days."
           }
         ],
-        "explanation": "Thin liquidity ($5.7M) limits exit capacity under stress. TVL was broadly flat over 30 days (−6.6%). Moderate swings: 12% max drawdown in 30 days."
+        "explanation": "Thin liquidity ($5.7M) limits exit capacity under stress. TVL was broadly flat over 30 days (−7.1%). Moderate swings: 12% max drawdown in 30 days."
       },
       {
         "key": "activity",
@@ -519,8 +519,8 @@
             "key": "age",
             "label": "Oldest tracked contract age",
             "value": "16 months",
-            "raw": 15.985963964858009,
-            "score": 76.6,
+            "raw": 15.996014431851366,
+            "score": 76.7,
             "weight": 0.15,
             "explanation": "Contracts have 16 months of production history."
           },
@@ -556,79 +556,79 @@
   },
   {
     "slug": "bitflow",
-    "computedAt": "2026-12-17T22:17:53.980Z",
+    "computedAt": "2026-12-18T05:38:26.870Z",
     "methodologyVersion": "1.0.0",
-    "overall": 47,
+    "overall": 51,
     "band": "Elevated",
     "components": [
       {
         "key": "liquidity",
         "label": "Liquidity Health",
         "weight": 0.3,
-        "score": 28.3,
+        "score": 28.9,
         "factors": [
           {
             "key": "depth",
             "label": "Liquidity depth (TVL)",
-            "value": "$1.6M",
-            "raw": 1625791.18803,
-            "score": 30.3,
+            "value": "$1.7M",
+            "raw": 1676629.96158,
+            "score": 30.6,
             "weight": 0.5,
-            "explanation": "Thin liquidity ($1.6M) limits exit capacity under stress."
+            "explanation": "Thin liquidity ($1.7M) limits exit capacity under stress."
           },
           {
             "key": "trend30d",
             "label": "30-day TVL trend",
-            "value": "-34.7%",
-            "raw": -0.34742771290597335,
-            "score": 15.3,
+            "value": "-28.7%",
+            "raw": -0.2869503695620093,
+            "score": 21.3,
             "weight": 0.25,
-            "explanation": "TVL declined −34.7% over 30 days, signalling capital leaving."
+            "explanation": "TVL declined −28.7% over 30 days, signalling capital leaving."
           },
           {
             "key": "stability",
             "label": "30-day stability (drawdown, volatility)",
-            "value": "dd 36.3% · vol 6.1%/d",
-            "raw": 0.36327288478379044,
-            "score": 37.3,
+            "value": "dd 40.1% · vol 6.5%/d",
+            "raw": 0.400749445044091,
+            "score": 33.2,
             "weight": 0.25,
-            "explanation": "A 36% drawdown inside 30 days shows unstable capital."
+            "explanation": "A 40% drawdown inside 30 days shows unstable capital."
           }
         ],
-        "explanation": "Thin liquidity ($1.6M) limits exit capacity under stress. TVL declined −34.7% over 30 days, signalling capital leaving. A 36% drawdown inside 30 days shows unstable capital."
+        "explanation": "Thin liquidity ($1.7M) limits exit capacity under stress. TVL declined −28.7% over 30 days, signalling capital leaving. A 40% drawdown inside 30 days shows unstable capital."
       },
       {
         "key": "activity",
         "label": "Protocol Activity",
         "weight": 0.25,
-        "score": 37.7,
+        "score": 49.1,
         "factors": [
           {
             "key": "tx7d",
             "label": "Transactions, 7 days",
-            "value": "126",
-            "raw": 126,
-            "score": 36.8,
+            "value": "246",
+            "raw": 246,
+            "score": 46.4,
             "weight": 0.4,
-            "explanation": "126 transactions in 7 days: moderate usage."
+            "explanation": "246 transactions in 7 days: moderate usage."
           },
           {
             "key": "senders7d",
             "label": "Unique senders, 7 days",
-            "value": "35",
-            "raw": 35,
-            "score": 31.7,
+            "value": "56",
+            "raw": 56,
+            "score": 39.1,
             "weight": 0.35,
-            "explanation": "35 distinct addresses interacted: activity is concentrated in few users."
+            "explanation": "56 distinct addresses interacted: a modest user base."
           },
           {
             "key": "trend7d",
             "label": "7-day transaction trend vs prior week",
-            "value": "-57.1%",
-            "raw": -0.5714285714285714,
-            "score": 12.4,
+            "value": "-17.2%",
+            "raw": -0.1717171717171717,
+            "score": 45.7,
             "weight": 0.15,
-            "explanation": "Weekly transactions down −57.1% versus the prior week."
+            "explanation": "Weekly transactions stable (−17.2%) versus the prior week."
           },
           {
             "key": "success",
@@ -640,7 +640,7 @@
             "explanation": "100% of transactions succeeded."
           }
         ],
-        "explanation": "126 transactions in 7 days: moderate usage. 35 distinct addresses interacted: activity is concentrated in few users. Weekly transactions down −57.1% versus the prior week."
+        "explanation": "246 transactions in 7 days: moderate usage. 56 distinct addresses interacted: a modest user base. Weekly transactions stable (−17.2%) versus the prior week."
       },
       {
         "key": "collateral",
@@ -697,7 +697,7 @@
             "key": "age",
             "label": "Oldest tracked contract age",
             "value": "35 months",
-            "raw": 35.10665182455164,
+            "raw": 35.11670229192522,
             "score": 100,
             "weight": 0.15,
             "explanation": "Contracts have been live for 35 months."
@@ -734,71 +734,71 @@
   },
   {
     "slug": "alex",
-    "computedAt": "2026-12-17T22:17:53.980Z",
+    "computedAt": "2026-12-18T05:38:26.870Z",
     "methodologyVersion": "1.0.0",
-    "overall": 53,
+    "overall": 52,
     "band": "Elevated",
     "components": [
       {
         "key": "liquidity",
         "label": "Liquidity Health",
         "weight": 0.3,
-        "score": 22.8,
+        "score": 21.8,
         "factors": [
           {
             "key": "depth",
             "label": "Liquidity depth (TVL)",
-            "value": "$515K",
-            "raw": 515337.89856,
+            "value": "$516K",
+            "raw": 515947.10549,
             "score": 17.8,
             "weight": 0.5,
-            "explanation": "Thin liquidity ($515K) limits exit capacity under stress."
+            "explanation": "Thin liquidity ($516K) limits exit capacity under stress."
           },
           {
             "key": "trend30d",
             "label": "30-day TVL trend",
-            "value": "-36.1%",
-            "raw": -0.3613503496513896,
-            "score": 13.9,
+            "value": "-37.2%",
+            "raw": -0.3723820961059372,
+            "score": 12.8,
             "weight": 0.25,
-            "explanation": "TVL declined −36.1% over 30 days, signalling capital leaving."
+            "explanation": "TVL declined −37.2% over 30 days, signalling capital leaving."
           },
           {
             "key": "stability",
             "label": "30-day stability (drawdown, volatility)",
-            "value": "dd 37.6% · vol 4.7%/d",
-            "raw": 0.37601572611644724,
-            "score": 41.5,
+            "value": "dd 40.3% · vol 4.9%/d",
+            "raw": 0.40290631477534816,
+            "score": 38.7,
             "weight": 0.25,
-            "explanation": "A 38% drawdown inside 30 days shows unstable capital."
+            "explanation": "A 40% drawdown inside 30 days shows unstable capital."
           }
         ],
-        "explanation": "Thin liquidity ($515K) limits exit capacity under stress. TVL declined −36.1% over 30 days, signalling capital leaving. A 38% drawdown inside 30 days shows unstable capital."
+        "explanation": "Thin liquidity ($516K) limits exit capacity under stress. TVL declined −37.2% over 30 days, signalling capital leaving. A 40% drawdown inside 30 days shows unstable capital."
       },
       {
         "key": "activity",
         "label": "Protocol Activity",
         "weight": 0.25,
-        "score": 70.4,
+        "score": 70.2,
         "factors": [
           {
             "key": "tx7d",
             "label": "Transactions, 7 days",
-            "value": "1,680 (est.)",
-            "raw": 1680,
-            "score": 74.2,
+            "value": "1,615 (est.)",
+            "raw": 1615,
+            "score": 73.6,
             "weight": 0.4,
-            "note": "Sampled: 5 of 7 days covered by the pagination cap.",
-            "explanation": "1,680 transactions in 7 days: sustained usage."
+            "note": "Sampled: 5.2 of 7 days covered by the pagination cap.",
+            "explanation": "1,615 transactions in 7 days: sustained usage."
           },
           {
             "key": "senders7d",
             "label": "Unique senders, 7 days",
-            "value": "179 (est.)",
-            "raw": 179,
-            "score": 57.6,
+            "value": "180 (est.)",
+            "raw": 180,
+            "score": 57.7,
             "weight": 0.35,
-            "explanation": "179 distinct addresses interacted: a modest user base."
+            "explanation": "180 distinct addresses interacted: a modest user base."
           },
           {
             "key": "trend7d",
@@ -820,7 +820,7 @@
             "explanation": "100% of transactions succeeded."
           }
         ],
-        "explanation": "1,680 transactions in 7 days: sustained usage. 179 distinct addresses interacted: a modest user base. Prior week not covered; trend excluded from the score."
+        "explanation": "1,615 transactions in 7 days: sustained usage. 180 distinct addresses interacted: a modest user base. Prior week not covered; trend excluded from the score."
       },
       {
         "key": "collateral",
@@ -877,7 +877,7 @@
             "key": "age",
             "label": "Oldest tracked contract age",
             "value": "31 months",
-            "raw": 30.50286918672738,
+            "raw": 30.51291965448119,
             "score": 100,
             "weight": 0.15,
             "explanation": "Contracts have been live for 31 months."
