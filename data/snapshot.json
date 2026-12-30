@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-30T06:51:55.867Z",
+  "generatedAt": "2026-12-30T23:54:33.006Z",
   "methodologyVersion": "1.0.0",
   "market": {
     "protocolsTracked": 5,
-    "totalTvlUsd": 87152971.46154001,
-    "totalTvlChange7d": -0.004251643828055243,
-    "totalTvlChange30d": -0.19319100996831043,
-    "activeAddresses7d": 207,
-    "tx7d": 1042,
+    "totalTvlUsd": 82727217.82192001,
+    "totalTvlChange7d": -0.054817182071560486,
+    "totalTvlChange30d": -0.23416193458774964,
+    "activeAddresses7d": 218,
+    "tx7d": 1113,
     "avgScore": 53,
     "index": {
       "score": 53,
@@ -799,41 +799,35 @@
       },
       {
         "date": "2026-12-30",
-        "tvlUsd": 87152971.46154001
+        "tvlUsd": 82727217.82192001
       }
     ],
     "receiptOverlap": {
-      "totalUsd": 20925466.72321,
+      "totalUsd": 19474932.952659998,
       "items": [
         {
           "holder": "zest",
           "token": "STBTC",
           "backedBy": "stackingdao",
-          "usd": 17451544.24339
-        },
-        {
-          "holder": "zest",
-          "token": "STSTX",
-          "backedBy": "stackingdao",
-          "usd": 2025158.67683
+          "usd": 18019460.16939
         },
         {
           "holder": "zest",
           "token": "STSTXBTC",
           "backedBy": "stackingdao",
-          "usd": 1344484.01979
+          "usd": 1362108.35648
         },
         {
           "holder": "bitflow",
           "token": "STSTX",
           "backedBy": "stackingdao",
-          "usd": 104240.27497
+          "usd": 93325.09654
         },
         {
           "holder": "alex",
           "token": "STSTX",
           "backedBy": "stackingdao",
-          "usd": 39.50823
+          "usd": 39.33025
         }
       ],
       "mappedTokens": [
@@ -843,7 +837,7 @@
       ],
       "missingBreakdowns": []
     },
-    "overlapAdjustedEstimateUsd": 66227504.738330014
+    "overlapAdjustedEstimateUsd": 63252284.86926001
   },
   "protocols": [
     {
@@ -870,7 +864,7 @@
           "blockHeight": 8754810,
           "deployedAt": "2026-08-13T18:04:49.000Z",
           "sourceBytes": 15073,
-          "txTotal": 1598
+          "txTotal": 1601
         },
         {
           "id": "SP2VCQJGH7PHP2DJK7Z0V48AGBHQAW3R3ZW1QF4N.pool-borrow-v2-1",
@@ -893,27 +887,25 @@
       ],
       "hasCollateral": true,
       "metrics": {
-        "tvlUsd": 31608683.95088,
-        "borrowedUsd": 15320710.66653,
-        "utilization": 0.32646299385345745,
-        "tvlChange24h": -0.023740495562667985,
-        "tvlChange7d": 0.0017180116074192874,
-        "tvlChange30d": -0.12863424199587184,
+        "tvlUsd": 26268819.94227,
+        "borrowedUsd": 9499417.95502,
+        "utilization": 0.26558249758620983,
+        "tvlChange24h": -0.18866646966869235,
+        "tvlChange7d": -0.16750883647240758,
+        "tvlChange30d": -0.27583982185272865,
         "tx7d": 10,
         "uniqueSenders7d": 6,
         "activitySampled": false,
         "tokens": {
+          "STX": 582632.57883,
+          "SBTC": 5965114.50981,
           "USDH": 339504.32775,
-          "USDCX": 4091162.96996,
-          "STX": 572126.80488,
-          "STSTX": 2025158.67683,
-          "SBTC": 5784702.90828,
-          "STSTXBTC": 1344484.01979,
-          "STBTC": 17451544.24339
+          "STSTXBTC": 1362108.35648,
+          "STBTC": 18019460.16939
         },
         "tvlSource": "DefiLlama",
-        "tvlFetchedAt": "2026-12-30T06:45:05.714Z",
-        "tvlAsOf": "2026-12-30T06:43:23.000Z"
+        "tvlFetchedAt": "2026-12-30T23:49:25.954Z",
+        "tvlAsOf": "2026-12-30T23:38:47.000Z"
       },
       "dataQuality": {
         "excludedTvlPoints": 1,
@@ -923,53 +915,53 @@
       },
       "score": {
         "slug": "zest",
-        "computedAt": "2026-12-30T06:51:55.867Z",
+        "computedAt": "2026-12-30T23:54:33.006Z",
         "methodologyVersion": "1.0.0",
-        "overall": 63,
+        "overall": 62,
         "band": "Moderate",
         "components": [
           {
             "key": "liquidity",
             "label": "Liquidity Health",
             "weight": 0.3,
-            "score": 58.4,
+            "score": 48.5,
             "factors": [
               {
                 "key": "depth",
                 "label": "Liquidity depth (TVL)",
-                "value": "$31.6M",
-                "raw": 31608683.95088,
-                "score": 62.5,
+                "value": "$26.3M",
+                "raw": 26268819.94227,
+                "score": 60.5,
                 "weight": 0.5,
-                "explanation": "Mid-sized liquidity ($31.6M): adequate for normal flows, thinner under stress."
+                "explanation": "Mid-sized liquidity ($26.3M): adequate for normal flows, thinner under stress."
               },
               {
                 "key": "trend30d",
                 "label": "30-day TVL trend",
-                "value": "-12.9%",
-                "raw": -0.12863424199587184,
-                "score": 42.5,
+                "value": "-27.6%",
+                "raw": -0.27583982185272865,
+                "score": 22.4,
                 "weight": 0.25,
-                "explanation": "TVL declined −12.9% over 30 days, signalling capital leaving."
+                "explanation": "TVL declined −27.6% over 30 days, signalling capital leaving."
               },
               {
                 "key": "stability",
                 "label": "30-day stability (drawdown, volatility)",
-                "value": "dd 19.5% · vol 3.1%/d",
-                "raw": 0.1954043397806333,
-                "score": 66.1,
+                "value": "dd 27.6% · vol 4.6%/d",
+                "raw": 0.275839847828559,
+                "score": 50.5,
                 "weight": 0.25,
-                "explanation": "Moderate swings: 20% max drawdown in 30 days."
+                "explanation": "A 28% drawdown inside 30 days shows unstable capital."
               }
             ],
             "note": "1 daily point(s) below 5% of the 90-day median were excluded as adapter outliers.",
-            "explanation": "Mid-sized liquidity ($31.6M): adequate for normal flows, thinner under stress. TVL declined −12.9% over 30 days, signalling capital leaving. Moderate swings: 20% max drawdown in 30 days."
+            "explanation": "Mid-sized liquidity ($26.3M): adequate for normal flows, thinner under stress. TVL declined −27.6% over 30 days, signalling capital leaving. A 28% drawdown inside 30 days shows unstable capital."
           },
           {
             "key": "activity",
             "label": "Protocol Activity",
             "weight": 0.25,
-            "score": 14,
+            "score": 14.6,
             "factors": [
               {
                 "key": "tx7d",
@@ -992,11 +984,12 @@
               {
                 "key": "trend7d",
                 "label": "7-day transaction trend vs prior week",
-                "value": "-69.7%",
-                "raw": -0.696969696969697,
-                "score": 10,
+                "value": "n/a",
+                "raw": null,
+                "score": null,
                 "weight": 0.15,
-                "explanation": "Weekly transactions down −69.7% versus the prior week."
+                "note": "Prior week not covered in this run; factor excluded.",
+                "explanation": "Prior week not covered; trend excluded from the score."
               },
               {
                 "key": "success",
@@ -1008,34 +1001,34 @@
                 "explanation": "100% of transactions succeeded."
               }
             ],
-            "explanation": "Only 10 transactions in 7 days on the tracked entry points: low direct usage. 6 distinct addresses interacted: activity is concentrated in few users. Weekly transactions down −69.7% versus the prior week."
+            "explanation": "Only 10 transactions in 7 days on the tracked entry points: low direct usage. 6 distinct addresses interacted: activity is concentrated in few users. Prior week not covered; trend excluded from the score."
           },
           {
             "key": "collateral",
             "label": "Collateral Health",
             "weight": 0.25,
-            "score": 93.9,
+            "score": 97.6,
             "factors": [
               {
                 "key": "utilization",
                 "label": "Utilisation (borrowed / supplied)",
-                "value": "32.6%",
-                "raw": 0.32646299385345745,
+                "value": "26.6%",
+                "raw": 0.26558249758620983,
                 "score": 100,
                 "weight": 0.7,
-                "explanation": "Utilisation of 33% leaves ample liquidity available for withdrawals."
+                "explanation": "Utilisation of 27% leaves ample liquidity available for withdrawals."
               },
               {
                 "key": "utilTrend7d",
                 "label": "Utilisation change, 7 days",
-                "value": "+0.1 pts",
-                "raw": 0.0007141709814840747,
-                "score": 79.7,
+                "value": "-6.0 pts",
+                "raw": -0.060166325285763544,
+                "score": 92,
                 "weight": 0.3,
-                "explanation": "Utilisation is unchanged over 7 days."
+                "explanation": "Utilisation fell 6.0 points in 7 days."
               }
             ],
-            "explanation": "Utilisation of 33% leaves ample liquidity available for withdrawals. Utilisation is unchanged over 7 days."
+            "explanation": "Utilisation of 27% leaves ample liquidity available for withdrawals. Utilisation fell 6.0 points in 7 days."
           },
           {
             "key": "transparency",
@@ -1083,7 +1076,7 @@
                 "key": "age",
                 "label": "Oldest tracked contract age",
                 "value": "24 months",
-                "raw": 24.417084869065434,
+                "raw": 24.440414437022437,
                 "score": 100,
                 "weight": 0.15,
                 "explanation": "Contracts have been live for 24 months."
@@ -1118,7 +1111,7 @@
           "transparency": 20
         }
       },
-      "delta7d": -4,
+      "delta7d": -5,
       "tvlHistory": [
         {
           "date": "2026-10-02",
@@ -1567,8 +1560,8 @@
         },
         {
           "date": "2026-12-30",
-          "tvlUsd": 31608683,
-          "borrowedUsd": 15320710
+          "tvlUsd": 26268819,
+          "borrowedUsd": 9499417
         }
       ],
       "liquidityScoreHistory": [
@@ -1930,7 +1923,7 @@
         },
         {
           "date": "2026-12-30",
-          "score": 58.4
+          "score": 48.5
         }
       ],
       "scoreHistory": [
@@ -2760,24 +2753,24 @@
         },
         {
           "date": "2026-12-30",
-          "overall": 63,
-          "liquidity": 58.4,
-          "activity": 14,
-          "collateral": 93.9,
+          "overall": 62,
+          "liquidity": 48.5,
+          "activity": 14.6,
+          "collateral": 97.6,
           "transparency": 95
         }
       ],
       "events": [
         {
-          "id": "438d0424e54a674f",
+          "id": "488d1bdd323111ed",
           "slug": "zest",
-          "ts": "2026-12-30T06:51:55.867Z",
-          "kind": "activity",
+          "ts": "2026-12-30T23:54:33.006Z",
+          "kind": "liquidity",
           "severity": "watch",
-          "message": "Zest Protocol weekly transactions −69.7% vs prior week",
-          "delta": -0.696969696969697,
+          "message": "Zest Protocol TVL −18.9% in 24h",
+          "delta": -0.18866646966869235,
           "impact": "Medium",
-          "reason": "Activity change detected"
+          "reason": "TVL movement detected"
         }
       ]
     },
@@ -2803,7 +2796,7 @@
           "blockHeight": 8712018,
           "deployedAt": "2026-08-06T14:33:10.000Z",
           "sourceBytes": 8462,
-          "txTotal": 1977
+          "txTotal": 1985
         },
         {
           "id": "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.stacking-dao-core-ststxbtc-v2",
@@ -2812,7 +2805,7 @@
           "blockHeight": 8712020,
           "deployedAt": "2026-08-06T14:33:10.000Z",
           "sourceBytes": 8079,
-          "txTotal": 1332
+          "txTotal": 1339
         },
         {
           "id": "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.stacking-dao-core-stbtc-v1",
@@ -2835,22 +2828,22 @@
       ],
       "hasCollateral": false,
       "metrics": {
-        "tvlUsd": 47669290.81907,
+        "tvlUsd": 48756621.83205,
         "borrowedUsd": null,
         "utilization": null,
-        "tvlChange24h": -0.01895168191948187,
-        "tvlChange7d": -0.00684636551260102,
-        "tvlChange30d": -0.23553602753127983,
-        "tx7d": 128,
-        "uniqueSenders7d": 67,
+        "tvlChange24h": 0.0034259168060708244,
+        "tvlChange7d": 0.01580735408080968,
+        "tvlChange30d": -0.21809869269183216,
+        "tx7d": 120,
+        "uniqueSenders7d": 71,
         "activitySampled": false,
         "tokens": {
-          "STX": 14301926.2938,
-          "SBTC": 33367364.52527
+          "STX": 14346185.45118,
+          "SBTC": 34410436.38087
         },
         "tvlSource": "DefiLlama",
-        "tvlFetchedAt": "2026-12-30T06:45:08.998Z",
-        "tvlAsOf": "2026-12-30T05:39:11.000Z"
+        "tvlFetchedAt": "2026-12-30T23:49:29.129Z",
+        "tvlAsOf": "2026-12-30T23:38:47.000Z"
       },
       "dataQuality": {
         "excludedTvlPoints": 1,
@@ -2860,34 +2853,34 @@
       },
       "score": {
         "slug": "stackingdao",
-        "computedAt": "2026-12-30T06:51:55.867Z",
+        "computedAt": "2026-12-30T23:54:33.006Z",
         "methodologyVersion": "1.0.0",
-        "overall": 62,
+        "overall": 61,
         "band": "Moderate",
         "components": [
           {
             "key": "liquidity",
             "label": "Liquidity Health",
             "weight": 0.3,
-            "score": 53.2,
+            "score": 53.7,
             "factors": [
               {
                 "key": "depth",
                 "label": "Liquidity depth (TVL)",
-                "value": "$47.7M",
-                "raw": 47669290.81907,
-                "score": 67,
+                "value": "$48.8M",
+                "raw": 48756621.83205,
+                "score": 67.2,
                 "weight": 0.5,
-                "explanation": "Mid-sized liquidity ($47.7M): adequate for normal flows, thinner under stress."
+                "explanation": "Mid-sized liquidity ($48.8M): adequate for normal flows, thinner under stress."
               },
               {
                 "key": "trend30d",
                 "label": "30-day TVL trend",
-                "value": "-23.6%",
-                "raw": -0.23553602753127983,
-                "score": 26.4,
+                "value": "-21.8%",
+                "raw": -0.21809869269183216,
+                "score": 28.2,
                 "weight": 0.25,
-                "explanation": "TVL declined −23.6% over 30 days, signalling capital leaving."
+                "explanation": "TVL declined −21.8% over 30 days, signalling capital leaving."
               },
               {
                 "key": "stability",
@@ -2900,52 +2893,52 @@
               }
             ],
             "note": "1 daily point(s) below 5% of the 90-day median were excluded as adapter outliers.",
-            "explanation": "Mid-sized liquidity ($47.7M): adequate for normal flows, thinner under stress. TVL declined −23.6% over 30 days, signalling capital leaving. A 30% drawdown inside 30 days shows unstable capital."
+            "explanation": "Mid-sized liquidity ($48.8M): adequate for normal flows, thinner under stress. TVL declined −21.8% over 30 days, signalling capital leaving. A 30% drawdown inside 30 days shows unstable capital."
           },
           {
             "key": "activity",
             "label": "Protocol Activity",
             "weight": 0.25,
-            "score": 45.2,
+            "score": 43.8,
             "factors": [
               {
                 "key": "tx7d",
                 "label": "Transactions, 7 days",
-                "value": "128",
-                "raw": 128,
-                "score": 37,
+                "value": "120",
+                "raw": 120,
+                "score": 36.1,
                 "weight": 0.4,
-                "explanation": "128 transactions in 7 days: moderate usage."
+                "explanation": "120 transactions in 7 days: moderate usage."
               },
               {
                 "key": "senders7d",
                 "label": "Unique senders, 7 days",
-                "value": "67",
-                "raw": 67,
-                "score": 41.9,
+                "value": "71",
+                "raw": 71,
+                "score": 42.9,
                 "weight": 0.35,
-                "explanation": "67 distinct addresses interacted: a modest user base."
+                "explanation": "71 distinct addresses interacted: a modest user base."
               },
               {
                 "key": "trend7d",
                 "label": "7-day transaction trend vs prior week",
-                "value": "-11.1%",
-                "raw": -0.11111111111111116,
-                "score": 50.7,
+                "value": "-21.6%",
+                "raw": -0.21568627450980393,
+                "score": 42,
                 "weight": 0.15,
-                "explanation": "Weekly transactions stable (−11.1%) versus the prior week."
+                "explanation": "Weekly transactions stable (−21.6%) versus the prior week."
               },
               {
                 "key": "success",
                 "label": "Transaction success rate",
-                "value": "95.3%",
-                "raw": 0.953125,
-                "score": 81.6,
+                "value": "95.0%",
+                "raw": 0.95,
+                "score": 80,
                 "weight": 0.1,
                 "explanation": "95% of transactions succeeded."
               }
             ],
-            "explanation": "128 transactions in 7 days: moderate usage. 67 distinct addresses interacted: a modest user base. Weekly transactions stable (−11.1%) versus the prior week."
+            "explanation": "120 transactions in 7 days: moderate usage. 71 distinct addresses interacted: a modest user base. Weekly transactions stable (−21.6%) versus the prior week."
           },
           {
             "key": "collateral",
@@ -3001,11 +2994,11 @@
               {
                 "key": "age",
                 "label": "Oldest tracked contract age",
-                "value": "36 months",
-                "raw": 36.48171299414148,
+                "value": "37 months",
+                "raw": 36.50504256209848,
                 "score": 100,
                 "weight": 0.15,
-                "explanation": "Contracts have been live for 36 months."
+                "explanation": "Contracts have been live for 37 months."
               },
               {
                 "key": "governance",
@@ -3037,7 +3030,7 @@
           "transparency": 26.669999999999998
         }
       },
-      "delta7d": -2,
+      "delta7d": -3,
       "tvlHistory": [
         {
           "date": "2026-10-02",
@@ -3397,7 +3390,7 @@
         },
         {
           "date": "2026-12-30",
-          "tvlUsd": 47669290
+          "tvlUsd": 48756621
         }
       ],
       "liquidityScoreHistory": [
@@ -3759,7 +3752,7 @@
         },
         {
           "date": "2026-12-30",
-          "score": 53.2
+          "score": 53.7
         }
       ],
       "scoreHistory": [
@@ -4589,9 +4582,9 @@
         },
         {
           "date": "2026-12-30",
-          "overall": 62,
-          "liquidity": 53.2,
-          "activity": 45.2,
+          "overall": 61,
+          "liquidity": 53.7,
+          "activity": 43.8,
           "collateral": null,
           "transparency": 95
         }
@@ -4660,24 +4653,24 @@
       ],
       "hasCollateral": true,
       "metrics": {
-        "tvlUsd": 5734531.83818,
+        "tvlUsd": 5737712.60012,
         "borrowedUsd": null,
         "utilization": null,
-        "tvlChange24h": -0.003385665242674988,
-        "tvlChange7d": -0.001568051229050811,
-        "tvlChange30d": -0.05654514356985081,
+        "tvlChange24h": -0.002832875052593797,
+        "tvlChange7d": -0.001014252866438838,
+        "tvlChange30d": -0.056021839247175145,
         "tx7d": 0,
         "uniqueSenders7d": 0,
         "activitySampled": false,
         "tokens": {
-          "STX": 38.44657,
+          "STX": 38.88889,
           "USDCX": 4559489.64094,
-          "SBTC": 1141244.41854,
-          "AEUSDC": 33759.33213
+          "SBTC": 1144424.39901,
+          "AEUSDC": 33759.67128
         },
         "tvlSource": "DefiLlama",
-        "tvlFetchedAt": "2026-12-30T06:45:26.790Z",
-        "tvlAsOf": "2026-12-30T05:39:23.000Z"
+        "tvlFetchedAt": "2026-12-30T23:49:40.952Z",
+        "tvlAsOf": "2026-12-30T13:46:23.000Z"
       },
       "dataQuality": {
         "excludedTvlPoints": 0,
@@ -4687,7 +4680,7 @@
       },
       "score": {
         "slug": "granite",
-        "computedAt": "2026-12-30T06:51:55.867Z",
+        "computedAt": "2026-12-30T23:54:33.006Z",
         "methodologyVersion": "1.0.0",
         "overall": 51,
         "band": "Elevated",
@@ -4696,13 +4689,13 @@
             "key": "liquidity",
             "label": "Liquidity Health",
             "weight": 0.3,
-            "score": 55.3,
+            "score": 55.4,
             "factors": [
               {
                 "key": "depth",
                 "label": "Liquidity depth (TVL)",
                 "value": "$5.7M",
-                "raw": 5734531.83818,
+                "raw": 5737712.60012,
                 "score": 44,
                 "weight": 0.5,
                 "explanation": "Thin liquidity ($5.7M) limits exit capacity under stress."
@@ -4710,11 +4703,11 @@
               {
                 "key": "trend30d",
                 "label": "30-day TVL trend",
-                "value": "-5.7%",
-                "raw": -0.05654514356985081,
-                "score": 55.1,
+                "value": "-5.6%",
+                "raw": -0.056021839247175145,
+                "score": 55.2,
                 "weight": 0.25,
-                "explanation": "TVL was broadly flat over 30 days (−5.7%)."
+                "explanation": "TVL was broadly flat over 30 days (−5.6%)."
               },
               {
                 "key": "stability",
@@ -4726,7 +4719,7 @@
                 "explanation": "Moderate swings: 12% max drawdown in 30 days."
               }
             ],
-            "explanation": "Thin liquidity ($5.7M) limits exit capacity under stress. TVL was broadly flat over 30 days (−5.7%). Moderate swings: 12% max drawdown in 30 days."
+            "explanation": "Thin liquidity ($5.7M) limits exit capacity under stress. TVL was broadly flat over 30 days (−5.6%). Moderate swings: 12% max drawdown in 30 days."
           },
           {
             "key": "activity",
@@ -4829,8 +4822,8 @@
                 "key": "age",
                 "label": "Oldest tracked contract age",
                 "value": "16 months",
-                "raw": 16.391908979641187,
-                "score": 77.8,
+                "raw": 16.415238547217964,
+                "score": 77.9,
                 "weight": 0.15,
                 "explanation": "Contracts have 16 months of production history."
               },
@@ -5224,7 +5217,7 @@
         },
         {
           "date": "2026-12-30",
-          "tvlUsd": 5734531
+          "tvlUsd": 5737712
         }
       ],
       "liquidityScoreHistory": [
@@ -5586,7 +5579,7 @@
         },
         {
           "date": "2026-12-30",
-          "score": 55.3
+          "score": 55.4
         }
       ],
       "scoreHistory": [
@@ -6417,7 +6410,7 @@
         {
           "date": "2026-12-30",
           "overall": 51,
-          "liquidity": 55.3,
+          "liquidity": 55.4,
           "activity": 11.8,
           "collateral": null,
           "transparency": 91.7
@@ -6454,32 +6447,32 @@
           "blockHeight": 152429,
           "deployedAt": "2024-06-02T10:07:20.000Z",
           "sourceBytes": 5222,
-          "txTotal": 635134
+          "txTotal": 635266
         }
       ],
       "hasCollateral": false,
       "metrics": {
-        "tvlUsd": 517761.54736,
+        "tvlUsd": 524954.17373,
         "borrowedUsd": null,
         "utilization": null,
-        "tvlChange24h": -0.01644406657827045,
-        "tvlChange7d": -0.028418619118568706,
-        "tvlChange30d": -0.3265258387704346,
-        "tx7d": 884,
-        "uniqueSenders7d": 119,
+        "tvlChange24h": -0.0027807298952542683,
+        "tvlChange7d": -0.014921630212457659,
+        "tvlChange30d": -0.31717008796917756,
+        "tx7d": 961,
+        "uniqueSenders7d": 125,
         "activitySampled": false,
         "tokens": {
-          "ALEX": 61552.93146,
-          "WSTX": 152007.76198,
-          "WBTC": 268622.37235,
-          "STX": 35230.50575,
+          "ALEX": 60569.7575,
+          "WSTX": 153703.50328,
+          "WBTC": 275163.58419,
+          "STX": 35162.42589,
           "USDH": 16.69171,
-          "STSTX": 39.50823,
-          "SBTC": 291.77588
+          "STSTX": 39.33025,
+          "SBTC": 298.88091
         },
         "tvlSource": "DefiLlama",
-        "tvlFetchedAt": "2026-12-30T06:47:28.414Z",
-        "tvlAsOf": "2026-12-30T06:43:23.000Z"
+        "tvlFetchedAt": "2026-12-30T23:50:15.640Z",
+        "tvlAsOf": "2026-12-30T23:41:23.000Z"
       },
       "dataQuality": {
         "excludedTvlPoints": 0,
@@ -6491,34 +6484,34 @@
       },
       "score": {
         "slug": "alex",
-        "computedAt": "2026-12-30T06:51:55.867Z",
+        "computedAt": "2026-12-30T23:54:33.006Z",
         "methodologyVersion": "1.0.0",
-        "overall": 50,
+        "overall": 51,
         "band": "Elevated",
         "components": [
           {
             "key": "liquidity",
             "label": "Liquidity Health",
             "weight": 0.3,
-            "score": 23.3,
+            "score": 23.6,
             "factors": [
               {
                 "key": "depth",
                 "label": "Liquidity depth (TVL)",
-                "value": "$518K",
-                "raw": 517761.54736,
-                "score": 17.9,
+                "value": "$525K",
+                "raw": 524954.17373,
+                "score": 18,
                 "weight": 0.5,
-                "explanation": "Thin liquidity ($518K) limits exit capacity under stress."
+                "explanation": "Thin liquidity ($525K) limits exit capacity under stress."
               },
               {
                 "key": "trend30d",
                 "label": "30-day TVL trend",
-                "value": "-32.7%",
-                "raw": -0.3265258387704346,
-                "score": 17.3,
+                "value": "-31.7%",
+                "raw": -0.31717008796917756,
+                "score": 18.3,
                 "weight": 0.25,
-                "explanation": "TVL declined −32.7% over 30 days, signalling capital leaving."
+                "explanation": "TVL declined −31.7% over 30 days, signalling capital leaving."
               },
               {
                 "key": "stability",
@@ -6530,31 +6523,31 @@
                 "explanation": "A 37% drawdown inside 30 days shows unstable capital."
               }
             ],
-            "explanation": "Thin liquidity ($518K) limits exit capacity under stress. TVL declined −32.7% over 30 days, signalling capital leaving. A 37% drawdown inside 30 days shows unstable capital."
+            "explanation": "Thin liquidity ($525K) limits exit capacity under stress. TVL declined −31.7% over 30 days, signalling capital leaving. A 37% drawdown inside 30 days shows unstable capital."
           },
           {
             "key": "activity",
             "label": "Protocol Activity",
             "weight": 0.25,
-            "score": 63.3,
+            "score": 64.2,
             "factors": [
               {
                 "key": "tx7d",
                 "label": "Transactions, 7 days",
-                "value": "884",
-                "raw": 884,
-                "score": 64.9,
+                "value": "961",
+                "raw": 961,
+                "score": 66.1,
                 "weight": 0.4,
-                "explanation": "884 transactions in 7 days: moderate usage."
+                "explanation": "961 transactions in 7 days: moderate usage."
               },
               {
                 "key": "senders7d",
                 "label": "Unique senders, 7 days",
-                "value": "119",
-                "raw": 119,
-                "score": 51.1,
+                "value": "125",
+                "raw": 125,
+                "score": 51.9,
                 "weight": 0.35,
-                "explanation": "119 distinct addresses interacted: a modest user base."
+                "explanation": "125 distinct addresses interacted: a modest user base."
               },
               {
                 "key": "trend7d",
@@ -6576,7 +6569,7 @@
                 "explanation": "100% of transactions succeeded."
               }
             ],
-            "explanation": "884 transactions in 7 days: moderate usage. 119 distinct addresses interacted: a modest user base. Prior week not covered; trend excluded from the score."
+            "explanation": "961 transactions in 7 days: moderate usage. 125 distinct addresses interacted: a modest user base. Prior week not covered; trend excluded from the score."
           },
           {
             "key": "collateral",
@@ -6633,7 +6626,7 @@
                 "key": "age",
                 "label": "Oldest tracked contract age",
                 "value": "31 months",
-                "raw": 30.908814201890788,
+                "raw": 30.93214376870711,
                 "score": 100,
                 "weight": 0.15,
                 "explanation": "Contracts have been live for 31 months."
@@ -6668,7 +6661,7 @@
           "transparency": 26.669999999999998
         }
       },
-      "delta7d": -2,
+      "delta7d": -1,
       "tvlHistory": [
         {
           "date": "2026-10-02",
@@ -7028,7 +7021,7 @@
         },
         {
           "date": "2026-12-30",
-          "tvlUsd": 517761
+          "tvlUsd": 524954
         }
       ],
       "liquidityScoreHistory": [
@@ -7390,7 +7383,7 @@
         },
         {
           "date": "2026-12-30",
-          "score": 23.3
+          "score": 23.6
         }
       ],
       "scoreHistory": [
@@ -8220,9 +8213,9 @@
         },
         {
           "date": "2026-12-30",
-          "overall": 50,
-          "liquidity": 23.3,
-          "activity": 63.3,
+          "overall": 51,
+          "liquidity": 23.6,
+          "activity": 64.2,
           "collateral": null,
           "transparency": 75
         }
@@ -8231,7 +8224,7 @@
         {
           "id": "d1bb66665653ca97",
           "slug": "alex",
-          "ts": "2026-12-30T06:51:55.867Z",
+          "ts": "2026-12-30T23:54:33.006Z",
           "kind": "transparency",
           "severity": "watch",
           "message": "ALEX: 1 registered contract(s) not found on-chain",
@@ -8265,7 +8258,7 @@
           "blockHeight": 135591,
           "deployedAt": "2024-01-14T06:46:58.000Z",
           "sourceBytes": 54105,
-          "txTotal": 152087
+          "txTotal": 152089
         },
         {
           "id": "SPQC38PW542EQJ5M11CR25P7BS1CA6QT4TBXGB3M.stableswap-usda-aeusdc-v-1-4",
@@ -8288,29 +8281,28 @@
       ],
       "hasCollateral": false,
       "metrics": {
-        "tvlUsd": 1622703.30605,
+        "tvlUsd": 1439109.27375,
         "borrowedUsd": null,
         "utilization": null,
-        "tvlChange24h": -0.0025286765198544066,
-        "tvlChange7d": -0.043374195709665504,
-        "tvlChange30d": -0.36200223003887266,
-        "tx7d": 20,
-        "uniqueSenders7d": 15,
+        "tvlChange24h": -0.11538343049648489,
+        "tvlChange7d": -0.15160765290241343,
+        "tvlChange30d": -0.4341858404061286,
+        "tx7d": 22,
+        "uniqueSenders7d": 16,
         "activitySampled": false,
         "tokens": {
-          "STX": 1214543.24193,
-          "AEUSDC": 63902.25308,
-          "USDT": 82.47359,
-          "STSTX": 104240.27497,
-          "ABTC": 10766.51991,
-          "BTC": 2653.59968,
+          "STX": 1146873.44179,
+          "AEUSDC": 63907.67388,
+          "USDT": 82.47029,
+          "ABTC": 10789.81651,
+          "BTC": 2659.34154,
+          "STSTX": 93325.09654,
           "USDH": 8861.48874,
-          "USDCX": 82962.02572,
-          "SBTC": 134691.42843
+          "SBTC": 112609.94445
         },
         "tvlSource": "DefiLlama",
-        "tvlFetchedAt": "2026-12-30T06:45:44.014Z",
-        "tvlAsOf": "2026-12-30T03:29:11.000Z"
+        "tvlFetchedAt": "2026-12-30T23:49:47.292Z",
+        "tvlAsOf": "2026-12-30T20:41:35.000Z"
       },
       "dataQuality": {
         "excludedTvlPoints": 0,
@@ -8320,79 +8312,79 @@
       },
       "score": {
         "slug": "bitflow",
-        "computedAt": "2026-12-30T06:51:55.867Z",
+        "computedAt": "2026-12-30T23:54:33.006Z",
         "methodologyVersion": "1.0.0",
-        "overall": 41,
+        "overall": 40,
         "band": "Elevated",
         "components": [
           {
             "key": "liquidity",
             "label": "Liquidity Health",
             "weight": 0.3,
-            "score": 27.1,
+            "score": 23.7,
             "factors": [
               {
                 "key": "depth",
                 "label": "Liquidity depth (TVL)",
-                "value": "$1.6M",
-                "raw": 1622703.30605,
-                "score": 30.3,
+                "value": "$1.4M",
+                "raw": 1439109.27375,
+                "score": 29,
                 "weight": 0.5,
-                "explanation": "Thin liquidity ($1.6M) limits exit capacity under stress."
+                "explanation": "Thin liquidity ($1.4M) limits exit capacity under stress."
               },
               {
                 "key": "trend30d",
                 "label": "30-day TVL trend",
-                "value": "-36.2%",
-                "raw": -0.36200223003887266,
-                "score": 13.8,
+                "value": "-43.4%",
+                "raw": -0.4341858404061286,
+                "score": 6.6,
                 "weight": 0.25,
-                "explanation": "TVL declined −36.2% over 30 days, signalling capital leaving."
+                "explanation": "TVL declined −43.4% over 30 days, signalling capital leaving."
               },
               {
                 "key": "stability",
                 "label": "30-day stability (drawdown, volatility)",
-                "value": "dd 39.8% · vol 6.3%/d",
-                "raw": 0.39841104397956933,
-                "score": 33.9,
+                "value": "dd 43.4% · vol 6.5%/d",
+                "raw": 0.4341859480363336,
+                "score": 30.3,
                 "weight": 0.25,
-                "explanation": "A 40% drawdown inside 30 days shows unstable capital."
+                "explanation": "A 43% drawdown inside 30 days shows unstable capital."
               }
             ],
-            "explanation": "Thin liquidity ($1.6M) limits exit capacity under stress. TVL declined −36.2% over 30 days, signalling capital leaving. A 40% drawdown inside 30 days shows unstable capital."
+            "explanation": "Thin liquidity ($1.4M) limits exit capacity under stress. TVL declined −43.4% over 30 days, signalling capital leaving. A 43% drawdown inside 30 days shows unstable capital."
           },
           {
             "key": "activity",
             "label": "Protocol Activity",
             "weight": 0.25,
-            "score": 22.3,
+            "score": 23.2,
             "factors": [
               {
                 "key": "tx7d",
                 "label": "Transactions, 7 days",
-                "value": "20",
-                "raw": 20,
-                "score": 10.7,
+                "value": "22",
+                "raw": 22,
+                "score": 12.1,
                 "weight": 0.4,
-                "explanation": "Only 20 transactions in 7 days on the tracked entry points: low direct usage."
+                "explanation": "Only 22 transactions in 7 days on the tracked entry points: low direct usage."
               },
               {
                 "key": "senders7d",
                 "label": "Unique senders, 7 days",
-                "value": "15",
-                "raw": 15,
-                "score": 18.7,
+                "value": "16",
+                "raw": 16,
+                "score": 19.6,
                 "weight": 0.35,
-                "explanation": "15 distinct addresses interacted: activity is concentrated in few users."
+                "explanation": "16 distinct addresses interacted: activity is concentrated in few users."
               },
               {
                 "key": "trend7d",
                 "label": "7-day transaction trend vs prior week",
-                "value": "-89.7%",
-                "raw": -0.8974358974358975,
+                "value": "-87.8%",
+                "raw": -0.8777777777777778,
                 "score": 10,
                 "weight": 0.15,
-                "explanation": "Weekly transactions down −89.7% versus the prior week."
+                "explanation": "Weekly transactions down −87.8% versus the prior week."
               },
               {
                 "key": "success",
@@ -8404,7 +8396,7 @@
                 "explanation": "100% of transactions succeeded."
               }
             ],
-            "explanation": "Only 20 transactions in 7 days on the tracked entry points: low direct usage. 15 distinct addresses interacted: activity is concentrated in few users. Weekly transactions down −89.7% versus the prior week."
+            "explanation": "Only 22 transactions in 7 days on the tracked entry points: low direct usage. 16 distinct addresses interacted: activity is concentrated in few users. Weekly transactions down −87.8% versus the prior week."
           },
           {
             "key": "collateral",
@@ -8461,7 +8453,7 @@
                 "key": "age",
                 "label": "Oldest tracked contract age",
                 "value": "36 months",
-                "raw": 35.512596839715044,
+                "raw": 35.53592640691159,
                 "score": 100,
                 "weight": 0.15,
                 "explanation": "Contracts have been live for 36 months."
@@ -8496,7 +8488,7 @@
           "transparency": 26.669999999999998
         }
       },
-      "delta7d": -11,
+      "delta7d": -12,
       "tvlHistory": [
         {
           "date": "2026-10-02",
@@ -8856,7 +8848,7 @@
         },
         {
           "date": "2026-12-30",
-          "tvlUsd": 1622703
+          "tvlUsd": 1439109
         }
       ],
       "liquidityScoreHistory": [
@@ -9218,7 +9210,7 @@
         },
         {
           "date": "2026-12-30",
-          "score": 27.1
+          "score": 23.7
         }
       ],
       "scoreHistory": [
@@ -10048,22 +10040,33 @@
         },
         {
           "date": "2026-12-30",
-          "overall": 41,
-          "liquidity": 27.1,
-          "activity": 22.3,
+          "overall": 40,
+          "liquidity": 23.7,
+          "activity": 23.2,
           "collateral": null,
           "transparency": 85
         }
       ],
       "events": [
         {
+          "id": "2c728799d4a11857",
+          "slug": "bitflow",
+          "ts": "2026-12-30T23:54:33.006Z",
+          "kind": "liquidity",
+          "severity": "watch",
+          "message": "Bitflow TVL −11.5% in 24h",
+          "delta": -0.11538343049648489,
+          "impact": "Medium",
+          "reason": "TVL movement detected"
+        },
+        {
           "id": "383e1f6585ca0ee4",
           "slug": "bitflow",
-          "ts": "2026-12-30T06:51:55.867Z",
+          "ts": "2026-12-30T23:54:33.006Z",
           "kind": "activity",
           "severity": "watch",
-          "message": "Bitflow weekly transactions −89.7% vs prior week",
-          "delta": -0.8974358974358975,
+          "message": "Bitflow weekly transactions −87.8% vs prior week",
+          "delta": -0.8777777777777778,
           "impact": "Medium",
           "reason": "Activity change detected"
         }
@@ -10071,6 +10074,28 @@
     }
   ],
   "events": [
+    {
+      "id": "2c728799d4a11857",
+      "slug": "bitflow",
+      "ts": "2026-12-30T23:54:33.006Z",
+      "kind": "liquidity",
+      "severity": "watch",
+      "message": "Bitflow TVL −11.5% in 24h",
+      "delta": -0.11538343049648489,
+      "impact": "Medium",
+      "reason": "TVL movement detected"
+    },
+    {
+      "id": "488d1bdd323111ed",
+      "slug": "zest",
+      "ts": "2026-12-30T23:54:33.006Z",
+      "kind": "liquidity",
+      "severity": "watch",
+      "message": "Zest Protocol TVL −18.9% in 24h",
+      "delta": -0.18866646966869235,
+      "impact": "Medium",
+      "reason": "TVL movement detected"
+    },
     {
       "id": "d1bb66665653ca97",
       "slug": "alex",
@@ -11148,53 +11173,31 @@
       "delta": 1.141025641025641,
       "impact": "Medium",
       "reason": "Activity change detected"
-    },
-    {
-      "id": "59bcfc58ae9d9105",
-      "slug": "bitflow",
-      "ts": "2026-12-09T11:43:58.223Z",
-      "kind": "liquidity",
-      "severity": "watch",
-      "message": "Bitflow TVL −22.0% over 7 days",
-      "delta": -0.21996060531453845,
-      "impact": "Medium",
-      "reason": "TVL movement detected"
-    },
-    {
-      "id": "5fac4e8df779e145",
-      "slug": "stackingdao",
-      "ts": "2026-12-09T11:43:58.223Z",
-      "kind": "liquidity",
-      "severity": "watch",
-      "message": "StackingDAO TVL −20.0% over 7 days",
-      "delta": -0.19973426539697162,
-      "impact": "Medium",
-      "reason": "TVL movement detected"
     }
   ],
   "staking": {
     "source": "live",
-    "fetchedAt": "2026-12-30T06:51:55.867Z",
+    "fetchedAt": "2026-12-30T23:54:33.006Z",
     "stackedStx": 503346017.644042,
-    "stackedUsd": 87322983.87097663,
-    "stxPriceUsd": 0.173485,
-    "totalStxSupply": 1893949641.654079,
-    "pctSupplyStacked": 0.26576525931515543,
+    "stackedUsd": 88677991.35047439,
+    "stxPriceUsd": 0.176177,
+    "totalStxSupply": 1894125600.787439,
+    "pctSupplyStacked": 0.26574057044305166,
     "currentCycle": 150,
     "cycleLengthBlocks": 2100,
-    "blocksUntilNextCycle": 877,
-    "nextCycleEta": "2027-01-05T09:01:55.867Z",
+    "blocksUntilNextCycle": 772,
+    "nextCycleEta": "2027-01-05T08:34:33.006Z",
     "minThresholdStx": 50000,
     "totalSigners": 37,
-    "btcRewardPerBlockAvg": 0.0040602,
-    "btcYieldPerCycleEst": 8.1204,
+    "btcRewardPerBlockAvg": 0.004058,
+    "btcYieldPerCycleEst": 8.116,
     "targetBtcApy": 0.03,
     "cumulativeBtcDistributed": 4224,
     "btcBonded": null,
     "bondPeriodBlocks": 25200,
     "programStatus": "PoX-5 bootstrap (Bitcoin Staking whitepaper, 2026-05-13)",
-    "liquidStackedUsd": 14301926.2938,
-    "stackingTvlUsd": 87322983.87097663,
+    "liquidStackedUsd": 14346185.45118,
+    "stackingTvlUsd": 88677991.35047439,
     "history": [
       {
         "cycle": 135,
