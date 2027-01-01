@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-31T20:03:01.352Z",
+  "generatedAt": "2027-01-01T07:14:48.311Z",
   "methodologyVersion": "1.0.0",
   "market": {
     "protocolsTracked": 5,
-    "totalTvlUsd": 77448140.22212,
-    "totalTvlChange7d": -0.09924438894726202,
-    "totalTvlChange30d": -0.2818838037272414,
-    "activeAddresses7d": 256,
-    "tx7d": 1241,
-    "avgScore": 50,
+    "totalTvlUsd": 77676300.02050999,
+    "totalTvlChange7d": -0.1371468060179858,
+    "totalTvlChange30d": -0.2815077687480878,
+    "activeAddresses7d": 282,
+    "tx7d": 1290,
+    "avgScore": 51,
     "index": {
-      "score": 50,
+      "score": 51,
       "band": "Elevated",
-      "previous": 53,
-      "change7d": -7,
-      "change30d": -8,
+      "previous": 50,
+      "change7d": -6,
+      "change30d": -7,
       "history": [
         {
           "date": "2026-09-18",
@@ -435,6 +435,10 @@
         {
           "date": "2026-12-31",
           "score": 50
+        },
+        {
+          "date": "2027-01-01",
+          "score": 51
         }
       ]
     },
@@ -445,10 +449,6 @@
       "High": 1
     },
     "ecosystemTvlHistory": [
-      {
-        "date": "2026-10-03",
-        "tvlUsd": 130301022
-      },
       {
         "date": "2026-10-04",
         "tvlUsd": 132205551
@@ -803,35 +803,39 @@
       },
       {
         "date": "2026-12-31",
-        "tvlUsd": 77448140.22212
+        "tvlUsd": 80173316
+      },
+      {
+        "date": "2027-01-01",
+        "tvlUsd": 77676300.02050999
       }
     ],
     "receiptOverlap": {
-      "totalUsd": 19276426.47029,
+      "totalUsd": 19232405.82454,
       "items": [
         {
           "holder": "zest",
           "token": "STBTC",
           "backedBy": "stackingdao",
-          "usd": 17813014.58887
+          "usd": 17742737.12148
         },
         {
           "holder": "zest",
           "token": "STSTXBTC",
           "backedBy": "stackingdao",
-          "usd": 1362949.89871
+          "usd": 1387603.7228
         },
         {
           "holder": "bitflow",
           "token": "STSTX",
           "backedBy": "stackingdao",
-          "usd": 100421.62778
+          "usd": 102025.06377
         },
         {
           "holder": "alex",
           "token": "STSTX",
           "backedBy": "stackingdao",
-          "usd": 40.35493
+          "usd": 39.91649
         }
       ],
       "mappedTokens": [
@@ -841,1834 +845,9 @@
       ],
       "missingBreakdowns": []
     },
-    "overlapAdjustedEstimateUsd": 58171713.75183
+    "overlapAdjustedEstimateUsd": 58443894.195969984
   },
   "protocols": [
-    {
-      "slug": "stackingdao",
-      "name": "StackingDAO",
-      "category": "Liquid Stacking",
-      "description": "Liquid stacking protocol. Users deposit STX and receive stSTX, which accrues Bitcoin stacking yield.",
-      "website": "https://app.stackingdao.com",
-      "docs": "https://docs.stackingdao.com/",
-      "github": "https://github.com/StackingDAO",
-      "assets": [
-        "STX",
-        "stSTX",
-        "sBTC",
-        "stSTXbtc"
-      ],
-      "contracts": [
-        {
-          "id": "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.stacking-dao-core-stx-v2",
-          "role": "stSTX core (deposit / withdraw)",
-          "found": true,
-          "blockHeight": 8712018,
-          "deployedAt": "2026-08-06T14:33:10.000Z",
-          "sourceBytes": 8462,
-          "txTotal": 1998
-        },
-        {
-          "id": "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.stacking-dao-core-ststxbtc-v2",
-          "role": "stSTXbtc core",
-          "found": true,
-          "blockHeight": 8712020,
-          "deployedAt": "2026-08-06T14:33:10.000Z",
-          "sourceBytes": 8079,
-          "txTotal": 1345
-        },
-        {
-          "id": "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.stacking-dao-core-stbtc-v1",
-          "role": "stBTC core",
-          "found": true,
-          "blockHeight": 8666706,
-          "deployedAt": "2026-07-30T11:31:10.000Z",
-          "sourceBytes": 8860,
-          "txTotal": 664
-        },
-        {
-          "id": "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.ststx-token",
-          "role": "stSTX token",
-          "found": true,
-          "blockHeight": 132118,
-          "deployedAt": "2023-12-15T18:47:07.000Z",
-          "sourceBytes": 2168,
-          "txTotal": 5598
-        }
-      ],
-      "hasCollateral": false,
-      "metrics": {
-        "tvlUsd": 48219196.02918,
-        "borrowedUsd": null,
-        "utilization": null,
-        "tvlChange24h": 0.013462781349745968,
-        "tvlChange7d": 0.024805924496727798,
-        "tvlChange30d": -0.2274420116159283,
-        "tx7d": 135,
-        "uniqueSenders7d": 79,
-        "activitySampled": false,
-        "tokens": {
-          "STX": 14307594.1952,
-          "SBTC": 33911601.83399
-        },
-        "tvlSource": "DefiLlama",
-        "tvlFetchedAt": "2026-12-31T19:57:36.938Z",
-        "tvlAsOf": "2026-12-31T19:09:23.000Z"
-      },
-      "dataQuality": {
-        "excludedTvlPoints": 1,
-        "note": "1 daily point(s) below 5% of the 90-day median were excluded as adapter outliers.",
-        "activitySampled": false,
-        "warnings": []
-      },
-      "score": {
-        "slug": "stackingdao",
-        "computedAt": "2026-12-31T20:03:01.352Z",
-        "methodologyVersion": "1.0.0",
-        "overall": 63,
-        "band": "Moderate",
-        "components": [
-          {
-            "key": "liquidity",
-            "label": "Liquidity Health",
-            "weight": 0.3,
-            "score": 53.4,
-            "factors": [
-              {
-                "key": "depth",
-                "label": "Liquidity depth (TVL)",
-                "value": "$48.2M",
-                "raw": 48219196.02918,
-                "score": 67.1,
-                "weight": 0.5,
-                "explanation": "Mid-sized liquidity ($48.2M): adequate for normal flows, thinner under stress."
-              },
-              {
-                "key": "trend30d",
-                "label": "30-day TVL trend",
-                "value": "-22.7%",
-                "raw": -0.2274420116159283,
-                "score": 27.3,
-                "weight": 0.25,
-                "explanation": "TVL declined −22.7% over 30 days, signalling capital leaving."
-              },
-              {
-                "key": "stability",
-                "label": "30-day stability (drawdown, volatility)",
-                "value": "dd 29.9% · vol 3.7%/d",
-                "raw": 0.29945706139557643,
-                "score": 52.2,
-                "weight": 0.25,
-                "explanation": "A 30% drawdown inside 30 days shows unstable capital."
-              }
-            ],
-            "note": "1 daily point(s) below 5% of the 90-day median were excluded as adapter outliers.",
-            "explanation": "Mid-sized liquidity ($48.2M): adequate for normal flows, thinner under stress. TVL declined −22.7% over 30 days, signalling capital leaving. A 30% drawdown inside 30 days shows unstable capital."
-          },
-          {
-            "key": "activity",
-            "label": "Protocol Activity",
-            "weight": 0.25,
-            "score": 47.6,
-            "factors": [
-              {
-                "key": "tx7d",
-                "label": "Transactions, 7 days",
-                "value": "135",
-                "raw": 135,
-                "score": 37.8,
-                "weight": 0.4,
-                "explanation": "135 transactions in 7 days: moderate usage."
-              },
-              {
-                "key": "senders7d",
-                "label": "Unique senders, 7 days",
-                "value": "79",
-                "raw": 79,
-                "score": 44.6,
-                "weight": 0.35,
-                "explanation": "79 distinct addresses interacted: a modest user base."
-              },
-              {
-                "key": "trend7d",
-                "label": "7-day transaction trend vs prior week",
-                "value": "+2.3%",
-                "raw": 0.022727272727272707,
-                "score": 61.9,
-                "weight": 0.15,
-                "explanation": "Weekly transactions stable (+2.3%) versus the prior week."
-              },
-              {
-                "key": "success",
-                "label": "Transaction success rate",
-                "value": "94.1%",
-                "raw": 0.9407407407407408,
-                "score": 76.3,
-                "weight": 0.1,
-                "explanation": "6% of transactions failed, which can indicate liquidation bots, front-running or UX issues."
-              }
-            ],
-            "explanation": "135 transactions in 7 days: moderate usage. 79 distinct addresses interacted: a modest user base. Weekly transactions stable (+2.3%) versus the prior week. 6% of transactions failed, which can indicate liquidation bots, front-running or UX issues."
-          },
-          {
-            "key": "collateral",
-            "label": "Collateral Health",
-            "weight": 0.25,
-            "score": null,
-            "factors": [],
-            "note": "Not applicable: protocol has no collateralised borrowing. Weight redistributed.",
-            "explanation": "Not applicable: protocol has no collateralised borrowing. Weight redistributed."
-          },
-          {
-            "key": "transparency",
-            "label": "Security & Transparency",
-            "weight": 0.2,
-            "score": 95,
-            "factors": [
-              {
-                "key": "source",
-                "label": "Contract source verifiable on-chain",
-                "value": "4/4 contracts",
-                "raw": 1,
-                "score": 100,
-                "weight": 0.2,
-                "explanation": "All tracked contracts are found on-chain with readable Clarity source."
-              },
-              {
-                "key": "audits",
-                "label": "Public audits listed",
-                "value": "5",
-                "raw": 5,
-                "score": 100,
-                "weight": 0.25,
-                "explanation": "5 public audits listed."
-              },
-              {
-                "key": "github",
-                "label": "Public source repository",
-                "value": "yes",
-                "raw": 1,
-                "score": 100,
-                "weight": 0.15,
-                "explanation": "Source repository is public."
-              },
-              {
-                "key": "docs",
-                "label": "Public documentation",
-                "value": "yes",
-                "raw": 1,
-                "score": 100,
-                "weight": 0.1,
-                "explanation": "Public documentation is available."
-              },
-              {
-                "key": "age",
-                "label": "Oldest tracked contract age",
-                "value": "37 months",
-                "raw": 36.532612109203896,
-                "score": 100,
-                "weight": 0.15,
-                "explanation": "Contracts have been live for 37 months."
-              },
-              {
-                "key": "governance",
-                "label": "Governance / upgrade control",
-                "value": "governance-contract",
-                "raw": null,
-                "note": "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.dao-multisig observed on-chain (propose/execute)",
-                "score": 100,
-                "weight": 0.1,
-                "explanation": "Upgrades are controlled by an on-chain governance contract or DAO."
-              },
-              {
-                "key": "bounty",
-                "label": "Bug bounty programme",
-                "value": "no",
-                "raw": 0,
-                "score": 0,
-                "weight": 0.05,
-                "explanation": "No public bug bounty programme."
-              }
-            ],
-            "explanation": "Strong public information: contract source verifiable on-chain, public audits listed, public source repository. No public bug bounty programme."
-          }
-        ],
-        "effectiveWeights": {
-          "liquidity": 40,
-          "activity": 33.33,
-          "collateral": 0,
-          "transparency": 26.669999999999998
-        }
-      },
-      "delta7d": 0,
-      "tvlHistory": [
-        {
-          "date": "2026-10-03",
-          "tvlUsd": 43671047
-        },
-        {
-          "date": "2026-10-04",
-          "tvlUsd": 45237158
-        },
-        {
-          "date": "2026-10-05",
-          "tvlUsd": 45884636
-        },
-        {
-          "date": "2026-10-06",
-          "tvlUsd": 56608738
-        },
-        {
-          "date": "2026-10-07",
-          "tvlUsd": 57500635
-        },
-        {
-          "date": "2026-10-08",
-          "tvlUsd": 82785163
-        },
-        {
-          "date": "2026-10-09",
-          "tvlUsd": 83156871
-        },
-        {
-          "date": "2026-10-10",
-          "tvlUsd": 84134667
-        },
-        {
-          "date": "2026-10-11",
-          "tvlUsd": 84824221
-        },
-        {
-          "date": "2026-10-12",
-          "tvlUsd": 85043924
-        },
-        {
-          "date": "2026-10-13",
-          "tvlUsd": 85147230
-        },
-        {
-          "date": "2026-10-14",
-          "tvlUsd": 87495038
-        },
-        {
-          "date": "2026-10-15",
-          "tvlUsd": 85967507
-        },
-        {
-          "date": "2026-10-16",
-          "tvlUsd": 86899326
-        },
-        {
-          "date": "2026-10-17",
-          "tvlUsd": 82888157
-        },
-        {
-          "date": "2026-10-18",
-          "tvlUsd": 81164068
-        },
-        {
-          "date": "2026-10-19",
-          "tvlUsd": 80661664
-        },
-        {
-          "date": "2026-10-20",
-          "tvlUsd": 80517532
-        },
-        {
-          "date": "2026-10-21",
-          "tvlUsd": 81183296
-        },
-        {
-          "date": "2026-10-22",
-          "tvlUsd": 91927571
-        },
-        {
-          "date": "2026-10-23",
-          "tvlUsd": 77116564
-        },
-        {
-          "date": "2026-10-24",
-          "tvlUsd": 75811168
-        },
-        {
-          "date": "2026-10-25",
-          "tvlUsd": 75279515
-        },
-        {
-          "date": "2026-10-26",
-          "tvlUsd": 74999414
-        },
-        {
-          "date": "2026-10-27",
-          "tvlUsd": 74902255
-        },
-        {
-          "date": "2026-10-28",
-          "tvlUsd": 75310124
-        },
-        {
-          "date": "2026-10-29",
-          "tvlUsd": 75328993
-        },
-        {
-          "date": "2026-10-30",
-          "tvlUsd": 69737094
-        },
-        {
-          "date": "2026-10-31",
-          "tvlUsd": 74533571
-        },
-        {
-          "date": "2026-11-01",
-          "tvlUsd": 75185473
-        },
-        {
-          "date": "2026-11-02",
-          "tvlUsd": 79362871
-        },
-        {
-          "date": "2026-11-03",
-          "tvlUsd": 74891974
-        },
-        {
-          "date": "2026-11-04",
-          "tvlUsd": 74661226
-        },
-        {
-          "date": "2026-11-05",
-          "tvlUsd": 79541951
-        },
-        {
-          "date": "2026-11-06",
-          "tvlUsd": 75276753
-        },
-        {
-          "date": "2026-11-07",
-          "tvlUsd": 76652181
-        },
-        {
-          "date": "2026-11-08",
-          "tvlUsd": 72492133
-        },
-        {
-          "date": "2026-11-09",
-          "tvlUsd": 73006710
-        },
-        {
-          "date": "2026-11-10",
-          "tvlUsd": 69815602
-        },
-        {
-          "date": "2026-11-11",
-          "tvlUsd": 72078136
-        },
-        {
-          "date": "2026-11-12",
-          "tvlUsd": 70731987
-        },
-        {
-          "date": "2026-11-13",
-          "tvlUsd": 68876003
-        },
-        {
-          "date": "2026-11-14",
-          "tvlUsd": 67956934
-        },
-        {
-          "date": "2026-11-15",
-          "tvlUsd": 61878274
-        },
-        {
-          "date": "2026-11-16",
-          "tvlUsd": 61010220
-        },
-        {
-          "date": "2026-11-17",
-          "tvlUsd": 61811189
-        },
-        {
-          "date": "2026-11-18",
-          "tvlUsd": 63815368
-        },
-        {
-          "date": "2026-11-19",
-          "tvlUsd": 62927148
-        },
-        {
-          "date": "2026-11-20",
-          "tvlUsd": 62301694
-        },
-        {
-          "date": "2026-11-21",
-          "tvlUsd": 58864559
-        },
-        {
-          "date": "2026-11-22",
-          "tvlUsd": 57466659
-        },
-        {
-          "date": "2026-11-23",
-          "tvlUsd": 57240893
-        },
-        {
-          "date": "2026-11-24",
-          "tvlUsd": 57653074
-        },
-        {
-          "date": "2026-11-25",
-          "tvlUsd": 54617280
-        },
-        {
-          "date": "2026-11-26",
-          "tvlUsd": 54659704
-        },
-        {
-          "date": "2026-11-27",
-          "tvlUsd": 60389317
-        },
-        {
-          "date": "2026-11-28",
-          "tvlUsd": 59312057
-        },
-        {
-          "date": "2026-11-29",
-          "tvlUsd": 62716641
-        },
-        {
-          "date": "2026-11-30",
-          "tvlUsd": 62356491
-        },
-        {
-          "date": "2026-12-01",
-          "tvlUsd": 62414986
-        },
-        {
-          "date": "2026-12-02",
-          "tvlUsd": 62607263
-        },
-        {
-          "date": "2026-12-03",
-          "tvlUsd": 61691018
-        },
-        {
-          "date": "2026-12-04",
-          "tvlUsd": 59292656
-        },
-        {
-          "date": "2026-12-05",
-          "tvlUsd": 54760848
-        },
-        {
-          "date": "2026-12-06",
-          "tvlUsd": 47778191
-        },
-        {
-          "date": "2026-12-07",
-          "tvlUsd": 49812798
-        },
-        {
-          "date": "2026-12-08",
-          "tvlUsd": 50422325
-        },
-        {
-          "date": "2026-12-09",
-          "tvlUsd": 50395906
-        },
-        {
-          "date": "2026-12-10",
-          "tvlUsd": 50412878
-        },
-        {
-          "date": "2026-12-11",
-          "tvlUsd": 49578101
-        },
-        {
-          "date": "2026-12-12",
-          "tvlUsd": 49151836
-        },
-        {
-          "date": "2026-12-13",
-          "tvlUsd": 48999352
-        },
-        {
-          "date": "2026-12-14",
-          "tvlUsd": 48605216
-        },
-        {
-          "date": "2026-12-15",
-          "tvlUsd": 46430256
-        },
-        {
-          "date": "2026-12-16",
-          "tvlUsd": 45199749
-        },
-        {
-          "date": "2026-12-17",
-          "tvlUsd": 43859076
-        },
-        {
-          "date": "2026-12-18",
-          "tvlUsd": 46085065
-        },
-        {
-          "date": "2026-12-19",
-          "tvlUsd": 47887132
-        },
-        {
-          "date": "2026-12-20",
-          "tvlUsd": 47709066
-        },
-        {
-          "date": "2026-12-21",
-          "tvlUsd": 47158531
-        },
-        {
-          "date": "2026-12-22",
-          "tvlUsd": 46302756
-        },
-        {
-          "date": "2026-12-23",
-          "tvlUsd": 47997902
-        },
-        {
-          "date": "2026-12-24",
-          "tvlUsd": 47052027
-        },
-        {
-          "date": "2026-12-25",
-          "tvlUsd": 49629382
-        },
-        {
-          "date": "2026-12-26",
-          "tvlUsd": 50207180
-        },
-        {
-          "date": "2026-12-27",
-          "tvlUsd": 48955002
-        },
-        {
-          "date": "2026-12-28",
-          "tvlUsd": 48740078
-        },
-        {
-          "date": "2026-12-29",
-          "tvlUsd": 48590156
-        },
-        {
-          "date": "2026-12-30",
-          "tvlUsd": 47578655
-        },
-        {
-          "date": "2026-12-31",
-          "tvlUsd": 48219196
-        }
-      ],
-      "liquidityScoreHistory": [
-        {
-          "date": "2026-10-03",
-          "score": 72.7
-        },
-        {
-          "date": "2026-10-04",
-          "score": 73
-        },
-        {
-          "date": "2026-10-05",
-          "score": 73
-        },
-        {
-          "date": "2026-10-06",
-          "score": 74.3
-        },
-        {
-          "date": "2026-10-07",
-          "score": 74.4
-        },
-        {
-          "date": "2026-10-08",
-          "score": 74.2
-        },
-        {
-          "date": "2026-10-09",
-          "score": 74.8
-        },
-        {
-          "date": "2026-10-10",
-          "score": 75
-        },
-        {
-          "date": "2026-10-11",
-          "score": 76.5
-        },
-        {
-          "date": "2026-10-12",
-          "score": 76.5
-        },
-        {
-          "date": "2026-10-13",
-          "score": 76.5
-        },
-        {
-          "date": "2026-10-14",
-          "score": 76.7
-        },
-        {
-          "date": "2026-10-15",
-          "score": 76.6
-        },
-        {
-          "date": "2026-10-16",
-          "score": 76.8
-        },
-        {
-          "date": "2026-10-17",
-          "score": 76.5
-        },
-        {
-          "date": "2026-10-18",
-          "score": 76.3
-        },
-        {
-          "date": "2026-10-19",
-          "score": 76.3
-        },
-        {
-          "date": "2026-10-20",
-          "score": 76.3
-        },
-        {
-          "date": "2026-10-21",
-          "score": 76.3
-        },
-        {
-          "date": "2026-10-22",
-          "score": 76.9
-        },
-        {
-          "date": "2026-10-23",
-          "score": 73.4
-        },
-        {
-          "date": "2026-10-24",
-          "score": 72.9
-        },
-        {
-          "date": "2026-10-25",
-          "score": 72.6
-        },
-        {
-          "date": "2026-10-26",
-          "score": 72.5
-        },
-        {
-          "date": "2026-10-27",
-          "score": 72.5
-        },
-        {
-          "date": "2026-10-28",
-          "score": 72.5
-        },
-        {
-          "date": "2026-10-29",
-          "score": 72.6
-        },
-        {
-          "date": "2026-10-30",
-          "score": 70.1
-        },
-        {
-          "date": "2026-10-31",
-          "score": 70.6
-        },
-        {
-          "date": "2026-11-01",
-          "score": 70.7
-        },
-        {
-          "date": "2026-11-02",
-          "score": 70.9
-        },
-        {
-          "date": "2026-11-03",
-          "score": 70.6
-        },
-        {
-          "date": "2026-11-04",
-          "score": 70.5
-        },
-        {
-          "date": "2026-11-05",
-          "score": 70.5
-        },
-        {
-          "date": "2026-11-06",
-          "score": 69.4
-        },
-        {
-          "date": "2026-11-07",
-          "score": 62.1
-        },
-        {
-          "date": "2026-11-08",
-          "score": 59.4
-        },
-        {
-          "date": "2026-11-09",
-          "score": 59.3
-        },
-        {
-          "date": "2026-11-10",
-          "score": 57
-        },
-        {
-          "date": "2026-11-11",
-          "score": 58.2
-        },
-        {
-          "date": "2026-11-12",
-          "score": 57.3
-        },
-        {
-          "date": "2026-11-13",
-          "score": 55.3
-        },
-        {
-          "date": "2026-11-14",
-          "score": 55
-        },
-        {
-          "date": "2026-11-15",
-          "score": 51
-        },
-        {
-          "date": "2026-11-16",
-          "score": 51.3
-        },
-        {
-          "date": "2026-11-17",
-          "score": 52.1
-        },
-        {
-          "date": "2026-11-18",
-          "score": 52.9
-        },
-        {
-          "date": "2026-11-19",
-          "score": 52.6
-        },
-        {
-          "date": "2026-11-20",
-          "score": 52.2
-        },
-        {
-          "date": "2026-11-21",
-          "score": 48.8
-        },
-        {
-          "date": "2026-11-22",
-          "score": 54
-        },
-        {
-          "date": "2026-11-23",
-          "score": 54.1
-        },
-        {
-          "date": "2026-11-24",
-          "score": 54.4
-        },
-        {
-          "date": "2026-11-25",
-          "score": 52.4
-        },
-        {
-          "date": "2026-11-26",
-          "score": 52.5
-        },
-        {
-          "date": "2026-11-27",
-          "score": 54.3
-        },
-        {
-          "date": "2026-11-28",
-          "score": 53.8
-        },
-        {
-          "date": "2026-11-29",
-          "score": 58.8
-        },
-        {
-          "date": "2026-11-30",
-          "score": 56.3
-        },
-        {
-          "date": "2026-12-01",
-          "score": 56
-        },
-        {
-          "date": "2026-12-02",
-          "score": 54.6
-        },
-        {
-          "date": "2026-12-03",
-          "score": 56
-        },
-        {
-          "date": "2026-12-04",
-          "score": 54.5
-        },
-        {
-          "date": "2026-12-05",
-          "score": 51.5
-        },
-        {
-          "date": "2026-12-06",
-          "score": 47.6
-        },
-        {
-          "date": "2026-12-07",
-          "score": 48.1
-        },
-        {
-          "date": "2026-12-08",
-          "score": 50
-        },
-        {
-          "date": "2026-12-09",
-          "score": 49.8
-        },
-        {
-          "date": "2026-12-10",
-          "score": 50.9
-        },
-        {
-          "date": "2026-12-11",
-          "score": 50
-        },
-        {
-          "date": "2026-12-12",
-          "score": 50.4
-        },
-        {
-          "date": "2026-12-13",
-          "score": 51.2
-        },
-        {
-          "date": "2026-12-14",
-          "score": 51.4
-        },
-        {
-          "date": "2026-12-15",
-          "score": 52.8
-        },
-        {
-          "date": "2026-12-16",
-          "score": 52
-        },
-        {
-          "date": "2026-12-17",
-          "score": 50.6
-        },
-        {
-          "date": "2026-12-18",
-          "score": 51.1
-        },
-        {
-          "date": "2026-12-19",
-          "score": 52.4
-        },
-        {
-          "date": "2026-12-20",
-          "score": 52.6
-        },
-        {
-          "date": "2026-12-21",
-          "score": 53.5
-        },
-        {
-          "date": "2026-12-22",
-          "score": 53.6
-        },
-        {
-          "date": "2026-12-23",
-          "score": 55.1
-        },
-        {
-          "date": "2026-12-24",
-          "score": 54
-        },
-        {
-          "date": "2026-12-25",
-          "score": 58.3
-        },
-        {
-          "date": "2026-12-26",
-          "score": 58.8
-        },
-        {
-          "date": "2026-12-27",
-          "score": 54.5
-        },
-        {
-          "date": "2026-12-28",
-          "score": 54.9
-        },
-        {
-          "date": "2026-12-29",
-          "score": 53.5
-        },
-        {
-          "date": "2026-12-30",
-          "score": 53.1
-        },
-        {
-          "date": "2026-12-31",
-          "score": 53.4
-        }
-      ],
-      "scoreHistory": [
-        {
-          "date": "2026-09-18",
-          "overall": 65,
-          "liquidity": 63.9,
-          "activity": 43.2,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-09-19",
-          "overall": 66,
-          "liquidity": 64.8,
-          "activity": 44.6,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-09-20",
-          "overall": 67,
-          "liquidity": 65.3,
-          "activity": 47,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-09-21",
-          "overall": 68,
-          "liquidity": 65.8,
-          "activity": 49.6,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-09-22",
-          "overall": 71,
-          "liquidity": 65.7,
-          "activity": 56.9,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-09-23",
-          "overall": 71,
-          "liquidity": 65.3,
-          "activity": 57.2,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-09-24",
-          "overall": 71,
-          "liquidity": 65.3,
-          "activity": 59.2,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-09-25",
-          "overall": 71,
-          "liquidity": 65.5,
-          "activity": 58.9,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-09-26",
-          "overall": 71,
-          "liquidity": 65.6,
-          "activity": 59.3,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-09-27",
-          "overall": 71,
-          "liquidity": 65.7,
-          "activity": 58.2,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-09-28",
-          "overall": 69,
-          "liquidity": 65.3,
-          "activity": 53.9,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-09-29",
-          "overall": 67,
-          "liquidity": 65.4,
-          "activity": 47.4,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-09-30",
-          "overall": 67,
-          "liquidity": 65.9,
-          "activity": 46.5,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-01",
-          "overall": 68,
-          "liquidity": 66.9,
-          "activity": 46.3,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-02",
-          "overall": 70,
-          "liquidity": 72.7,
-          "activity": 46.9,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-03",
-          "overall": 70,
-          "liquidity": 72.9,
-          "activity": 46.9,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-04",
-          "overall": 71,
-          "liquidity": 73,
-          "activity": 48.6,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-05",
-          "overall": 71,
-          "liquidity": 65.5,
-          "activity": 56.9,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-06",
-          "overall": 76,
-          "liquidity": 74.3,
-          "activity": 62.1,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-07",
-          "overall": 76,
-          "liquidity": 74.1,
-          "activity": 64,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-08",
-          "overall": 76,
-          "liquidity": 75,
-          "activity": 63.4,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-09",
-          "overall": 76,
-          "liquidity": 75,
-          "activity": 62.3,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-10",
-          "overall": 76,
-          "liquidity": 75.1,
-          "activity": 61.4,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-11",
-          "overall": 76,
-          "liquidity": 76.5,
-          "activity": 61.5,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-12",
-          "overall": 75,
-          "liquidity": 76.4,
-          "activity": 57.2,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-13",
-          "overall": 71,
-          "liquidity": 76.7,
-          "activity": 44.2,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-14",
-          "overall": 70,
-          "liquidity": 76.6,
-          "activity": 42.3,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-15",
-          "overall": 71,
-          "liquidity": 76.5,
-          "activity": 44.4,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-16",
-          "overall": 71,
-          "liquidity": 76.5,
-          "activity": 46.1,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-17",
-          "overall": 71,
-          "liquidity": 76.3,
-          "activity": 46.7,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-18",
-          "overall": 70,
-          "liquidity": 76.1,
-          "activity": 42.9,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-19",
-          "overall": 75,
-          "liquidity": 76.3,
-          "activity": 56.2,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-20",
-          "overall": 76,
-          "liquidity": 76.3,
-          "activity": 59.5,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-21",
-          "overall": 76,
-          "liquidity": 76.5,
-          "activity": 60.7,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-22",
-          "overall": 77,
-          "liquidity": 76,
-          "activity": 62.5,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-23",
-          "overall": 76,
-          "liquidity": 73.1,
-          "activity": 64.8,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-24",
-          "overall": 76,
-          "liquidity": 72.5,
-          "activity": 64.7,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-25",
-          "overall": 77,
-          "liquidity": 72.6,
-          "activity": 66.6,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-26",
-          "overall": 75,
-          "liquidity": 72.2,
-          "activity": 61.2,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-27",
-          "overall": 74,
-          "liquidity": 72.5,
-          "activity": 60.3,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-28",
-          "overall": 75,
-          "liquidity": 72.5,
-          "activity": 60.6,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-29",
-          "overall": 72,
-          "liquidity": 71.3,
-          "activity": 55.1,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-30",
-          "overall": 71,
-          "liquidity": 71,
-          "activity": 51.3,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-10-31",
-          "overall": 71,
-          "liquidity": 70.7,
-          "activity": 51.9,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-01",
-          "overall": 71,
-          "liquidity": 70.9,
-          "activity": 51,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-02",
-          "overall": 72,
-          "liquidity": 70.6,
-          "activity": 54,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-03",
-          "overall": 72,
-          "liquidity": 70.6,
-          "activity": 55.4,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-04",
-          "overall": 72,
-          "liquidity": 70.9,
-          "activity": 54.1,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-05",
-          "overall": 72,
-          "liquidity": 69.8,
-          "activity": 55.8,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-06",
-          "overall": 73,
-          "liquidity": 69.2,
-          "activity": 59.9,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-07",
-          "overall": 70,
-          "liquidity": 61.1,
-          "activity": 61.9,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-08",
-          "overall": 70,
-          "liquidity": 59.4,
-          "activity": 62.3,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-09",
-          "overall": 70,
-          "liquidity": 59.6,
-          "activity": 61.1,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-10",
-          "overall": 70,
-          "liquidity": 58.9,
-          "activity": 62,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-11",
-          "overall": 69,
-          "liquidity": 57.2,
-          "activity": 61.3,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-12",
-          "overall": 67,
-          "liquidity": 55.2,
-          "activity": 59.2,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-13",
-          "overall": 66,
-          "liquidity": 55,
-          "activity": 55.4,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-14",
-          "overall": 64,
-          "liquidity": 52.8,
-          "activity": 52.6,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-15",
-          "overall": 63,
-          "liquidity": 49.6,
-          "activity": 52,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-16",
-          "overall": 64,
-          "liquidity": 52,
-          "activity": 52.3,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-17",
-          "overall": 62,
-          "liquidity": 52.5,
-          "activity": 47.5,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-18",
-          "overall": 62,
-          "liquidity": 52.5,
-          "activity": 47.6,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-19",
-          "overall": 63,
-          "liquidity": 52.5,
-          "activity": 49.5,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-20",
-          "overall": 62,
-          "liquidity": 49.8,
-          "activity": 51.5,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-21",
-          "overall": 62,
-          "liquidity": 48.7,
-          "activity": 52.2,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-22",
-          "overall": 64,
-          "liquidity": 54.1,
-          "activity": 52.1,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-23",
-          "overall": 64,
-          "liquidity": 54.3,
-          "activity": 52.1,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-24",
-          "overall": 64,
-          "liquidity": 52.4,
-          "activity": 51.7,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-25",
-          "overall": 64,
-          "liquidity": 52.5,
-          "activity": 52.6,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-26",
-          "overall": 64,
-          "liquidity": 54.5,
-          "activity": 52,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-27",
-          "overall": 64,
-          "liquidity": 53.8,
-          "activity": 51.9,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-28",
-          "overall": 64,
-          "liquidity": 55.7,
-          "activity": 50.2,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-29",
-          "overall": 65,
-          "liquidity": 58.8,
-          "activity": 49.7,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-11-30",
-          "overall": 64,
-          "liquidity": 56.1,
-          "activity": 49.3,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-01",
-          "overall": 64,
-          "liquidity": 56,
-          "activity": 49.7,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-02",
-          "overall": 64,
-          "liquidity": 54.5,
-          "activity": 50.4,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-03",
-          "overall": 64,
-          "liquidity": 55.6,
-          "activity": 48.3,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-04",
-          "overall": 62,
-          "liquidity": 53,
-          "activity": 45.5,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-05",
-          "overall": 59,
-          "liquidity": 45.3,
-          "activity": 48.1,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-06",
-          "overall": 62,
-          "liquidity": 49.5,
-          "activity": 50.3,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-07",
-          "overall": 62,
-          "liquidity": 48.3,
-          "activity": 51.1,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-08",
-          "overall": 63,
-          "liquidity": 50.1,
-          "activity": 51.5,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-09",
-          "overall": 62,
-          "liquidity": 49.7,
-          "activity": 49.3,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-10",
-          "overall": 62,
-          "liquidity": 50.5,
-          "activity": 49.4,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-11",
-          "overall": 62,
-          "liquidity": 49.8,
-          "activity": 49.2,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-12",
-          "overall": 60,
-          "liquidity": 50.4,
-          "activity": 42.9,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-13",
-          "overall": 59,
-          "liquidity": 51.4,
-          "activity": 39.9,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-14",
-          "overall": 59,
-          "liquidity": 51.1,
-          "activity": 38.5,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-15",
-          "overall": 59,
-          "liquidity": 52.9,
-          "activity": 38.5,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-16",
-          "overall": 60,
-          "liquidity": 50.2,
-          "activity": 42.4,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-17",
-          "overall": 61,
-          "liquidity": 52.2,
-          "activity": 44.8,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-18",
-          "overall": 62,
-          "liquidity": 51.6,
-          "activity": 46.7,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-19",
-          "overall": 63,
-          "liquidity": 52.7,
-          "activity": 49.3,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-20",
-          "overall": 63,
-          "liquidity": 52.8,
-          "activity": 51.1,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-21",
-          "overall": 64,
-          "liquidity": 52.7,
-          "activity": 53.7,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-22",
-          "overall": 65,
-          "liquidity": 57.1,
-          "activity": 51.8,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-23",
-          "overall": 64,
-          "liquidity": 54.3,
-          "activity": 51,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-24",
-          "overall": 63,
-          "liquidity": 54.7,
-          "activity": 46.6,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-25",
-          "overall": 64,
-          "liquidity": 58,
-          "activity": 44.9,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-26",
-          "overall": 63,
-          "liquidity": 57.9,
-          "activity": 44.8,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-27",
-          "overall": 63,
-          "liquidity": 54.6,
-          "activity": 48.7,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-28",
-          "overall": 62,
-          "liquidity": 54.1,
-          "activity": 44.1,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-29",
-          "overall": 62,
-          "liquidity": 52.9,
-          "activity": 45.3,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-30",
-          "overall": 61,
-          "liquidity": 53.7,
-          "activity": 43.8,
-          "collateral": null,
-          "transparency": 95
-        },
-        {
-          "date": "2026-12-31",
-          "overall": 63,
-          "liquidity": 53.4,
-          "activity": 47.6,
-          "collateral": null,
-          "transparency": 95
-        }
-      ],
-      "events": []
-    },
     {
       "slug": "zest",
       "name": "Zest Protocol",
@@ -2693,7 +872,7 @@
           "blockHeight": 8754810,
           "deployedAt": "2026-08-13T18:04:49.000Z",
           "sourceBytes": 15073,
-          "txTotal": 1606
+          "txTotal": 1616
         },
         {
           "id": "SP2VCQJGH7PHP2DJK7Z0V48AGBHQAW3R3ZW1QF4N.pool-borrow-v2-1",
@@ -2716,25 +895,25 @@
       ],
       "hasCollateral": true,
       "metrics": {
-        "tvlUsd": 25985020.32856,
-        "borrowedUsd": 9416928.23512,
-        "utilization": 0.26600028013093974,
-        "tvlChange24h": -0.1794513064947018,
-        "tvlChange7d": -0.16193058118367437,
-        "tvlChange30d": -0.2801253235157483,
-        "tx7d": 12,
-        "uniqueSenders7d": 8,
+        "tvlUsd": 25998961.70448,
+        "borrowedUsd": 9381255.11033,
+        "utilization": 0.26515538780992004,
+        "tvlChange24h": -0.02418010479448094,
+        "tvlChange7d": -0.19709206928507458,
+        "tvlChange30d": -0.2803269941501535,
+        "tx7d": 22,
+        "uniqueSenders7d": 18,
         "activitySampled": false,
         "tokens": {
           "USDH": 333081.32775,
-          "STX": 585207.42367,
-          "SBTC": 5890767.08956,
-          "STSTXBTC": 1362949.89871,
-          "STBTC": 17813014.58887
+          "STX": 599049.03734,
+          "SBTC": 5936490.49511,
+          "STSTXBTC": 1387603.7228,
+          "STBTC": 17742737.12148
         },
         "tvlSource": "DefiLlama",
-        "tvlFetchedAt": "2026-12-31T19:57:26.316Z",
-        "tvlAsOf": "2026-12-31T19:39:35.000Z"
+        "tvlFetchedAt": "2027-01-01T07:10:14.584Z",
+        "tvlAsOf": "2027-01-01T06:38:59.000Z"
       },
       "dataQuality": {
         "excludedTvlPoints": 1,
@@ -2744,22 +923,22 @@
       },
       "score": {
         "slug": "zest",
-        "computedAt": "2026-12-31T20:03:01.352Z",
+        "computedAt": "2027-01-01T07:14:48.311Z",
         "methodologyVersion": "1.0.0",
-        "overall": 61,
+        "overall": 64,
         "band": "Moderate",
         "components": [
           {
             "key": "liquidity",
             "label": "Liquidity Health",
             "weight": 0.3,
-            "score": 48.3,
+            "score": 48.6,
             "factors": [
               {
                 "key": "depth",
                 "label": "Liquidity depth (TVL)",
                 "value": "$26.0M",
-                "raw": 25985020.32856,
+                "raw": 25998961.70448,
                 "score": 60.4,
                 "weight": 0.5,
                 "explanation": "Mid-sized liquidity ($26.0M): adequate for normal flows, thinner under stress."
@@ -2768,7 +947,7 @@
                 "key": "trend30d",
                 "label": "30-day TVL trend",
                 "value": "-28.0%",
-                "raw": -0.2801253235157483,
+                "raw": -0.2803269941501535,
                 "score": 22,
                 "weight": 0.25,
                 "explanation": "TVL declined −28.0% over 30 days, signalling capital leaving."
@@ -2776,9 +955,9 @@
               {
                 "key": "stability",
                 "label": "30-day stability (drawdown, volatility)",
-                "value": "dd 28.1% · vol 4.5%/d",
-                "raw": 0.2807129121911829,
-                "score": 50.5,
+                "value": "dd 28.0% · vol 4.2%/d",
+                "raw": 0.28032701365074914,
+                "score": 51.6,
                 "weight": 0.25,
                 "explanation": "A 28% drawdown inside 30 days shows unstable capital."
               }
@@ -2790,47 +969,46 @@
             "key": "activity",
             "label": "Protocol Activity",
             "weight": 0.25,
-            "score": 13.5,
+            "score": 24.3,
             "factors": [
               {
                 "key": "tx7d",
                 "label": "Transactions, 7 days",
-                "value": "12",
-                "raw": 12,
-                "score": 3.8,
+                "value": "22",
+                "raw": 22,
+                "score": 12.1,
                 "weight": 0.4,
-                "explanation": "Only 12 transactions in 7 days on the tracked entry points: low direct usage."
+                "explanation": "Only 22 transactions in 7 days on the tracked entry points: low direct usage."
               },
               {
                 "key": "senders7d",
                 "label": "Unique senders, 7 days",
-                "value": "8",
-                "raw": 8,
-                "score": 9.4,
+                "value": "18",
+                "raw": 18,
+                "score": 21.4,
                 "weight": 0.35,
-                "explanation": "8 distinct addresses interacted: activity is concentrated in few users."
+                "explanation": "18 distinct addresses interacted: activity is concentrated in few users."
               },
               {
                 "key": "trend7d",
                 "label": "7-day transaction trend vs prior week",
-                "value": "n/a",
-                "raw": null,
-                "score": null,
+                "value": "-42.1%",
+                "raw": -0.42105263157894735,
+                "score": 24.9,
                 "weight": 0.15,
-                "note": "Prior week not covered in this run; factor excluded.",
-                "explanation": "Prior week not covered; trend excluded from the score."
+                "explanation": "Weekly transactions down −42.1% versus the prior week."
               },
               {
                 "key": "success",
                 "label": "Transaction success rate",
-                "value": "91.7%",
-                "raw": 0.9166666666666666,
-                "score": 66.7,
+                "value": "95.5%",
+                "raw": 0.9545454545454546,
+                "score": 82.3,
                 "weight": 0.1,
-                "explanation": "8% of transactions failed, which can indicate liquidation bots, front-running or UX issues."
+                "explanation": "95% of transactions succeeded."
               }
             ],
-            "explanation": "Only 12 transactions in 7 days on the tracked entry points: low direct usage. 8 distinct addresses interacted: activity is concentrated in few users. Prior week not covered; trend excluded from the score. 8% of transactions failed, which can indicate liquidation bots, front-running or UX issues."
+            "explanation": "Only 22 transactions in 7 days on the tracked entry points: low direct usage. 18 distinct addresses interacted: activity is concentrated in few users. Weekly transactions down −42.1% versus the prior week."
           },
           {
             "key": "collateral",
@@ -2841,8 +1019,8 @@
               {
                 "key": "utilization",
                 "label": "Utilisation (borrowed / supplied)",
-                "value": "26.6%",
-                "raw": 0.26600028013093974,
+                "value": "26.5%",
+                "raw": 0.26515538780992004,
                 "score": 100,
                 "weight": 0.7,
                 "explanation": "Utilisation of 27% leaves ample liquidity available for withdrawals."
@@ -2851,8 +1029,8 @@
                 "key": "utilTrend7d",
                 "label": "Utilisation change, 7 days",
                 "value": "-6.1 pts",
-                "raw": -0.06095360500751745,
-                "score": 92.2,
+                "raw": -0.06132726398602051,
+                "score": 92.3,
                 "weight": 0.3,
                 "explanation": "Utilisation fell 6.1 points in 7 days."
               }
@@ -2905,7 +1083,7 @@
                 "key": "age",
                 "label": "Oldest tracked contract age",
                 "value": "24 months",
-                "raw": 24.467983983747626,
+                "raw": 24.48330973119555,
                 "score": 100,
                 "weight": 0.15,
                 "explanation": "Contracts have been live for 24 months."
@@ -2940,13 +1118,8 @@
           "transparency": 20
         }
       },
-      "delta7d": -9,
+      "delta7d": -8,
       "tvlHistory": [
-        {
-          "date": "2026-10-03",
-          "tvlUsd": 74858601,
-          "borrowedUsd": 14817512
-        },
         {
           "date": "2026-10-04",
           "tvlUsd": 74953511,
@@ -3389,15 +1562,16 @@
         },
         {
           "date": "2026-12-31",
-          "tvlUsd": 25985020,
-          "borrowedUsd": 9416928
+          "tvlUsd": 26643197,
+          "borrowedUsd": 9731111
+        },
+        {
+          "date": "2027-01-01",
+          "tvlUsd": 25998961,
+          "borrowedUsd": 9381255
         }
       ],
       "liquidityScoreHistory": [
-        {
-          "date": "2026-10-03",
-          "score": 73
-        },
         {
           "date": "2026-10-04",
           "score": 71.8
@@ -3752,7 +1926,11 @@
         },
         {
           "date": "2026-12-31",
-          "score": 48.3
+          "score": 49.5
+        },
+        {
+          "date": "2027-01-01",
+          "score": 48.6
         }
       ],
       "scoreHistory": [
@@ -4595,21 +2773,1884 @@
           "activity": 13.5,
           "collateral": 97.7,
           "transparency": 95
+        },
+        {
+          "date": "2027-01-01",
+          "overall": 64,
+          "liquidity": 48.6,
+          "activity": 24.3,
+          "collateral": 97.7,
+          "transparency": 95
         }
       ],
       "events": [
         {
-          "id": "f4b5f2449f134680",
+          "id": "7f9953bed201a0da",
           "slug": "zest",
-          "ts": "2026-12-31T20:03:01.352Z",
+          "ts": "2027-01-01T07:14:48.311Z",
+          "kind": "score",
+          "severity": "watch",
+          "message": "Zest Protocol overall score up 3 points to 64",
+          "delta": 3,
+          "impact": "Medium",
+          "reason": "Composite score change"
+        },
+        {
+          "id": "2c5523836ea1b2bb",
+          "slug": "zest",
+          "ts": "2027-01-01T07:14:48.311Z",
           "kind": "liquidity",
           "severity": "watch",
-          "message": "Zest Protocol TVL −17.9% in 24h",
-          "delta": -0.1794513064947018,
+          "message": "Zest Protocol TVL −19.7% over 7 days",
+          "delta": -0.19709206928507458,
           "impact": "Medium",
           "reason": "TVL movement detected"
+        },
+        {
+          "id": "94e3cc70feca0f1b",
+          "slug": "zest",
+          "ts": "2027-01-01T07:14:48.311Z",
+          "kind": "activity",
+          "severity": "watch",
+          "message": "Zest Protocol weekly transactions −42.1% vs prior week",
+          "delta": -0.42105263157894735,
+          "impact": "Medium",
+          "reason": "Activity change detected"
         }
       ]
+    },
+    {
+      "slug": "stackingdao",
+      "name": "StackingDAO",
+      "category": "Liquid Stacking",
+      "description": "Liquid stacking protocol. Users deposit STX and receive stSTX, which accrues Bitcoin stacking yield.",
+      "website": "https://app.stackingdao.com",
+      "docs": "https://docs.stackingdao.com/",
+      "github": "https://github.com/StackingDAO",
+      "assets": [
+        "STX",
+        "stSTX",
+        "sBTC",
+        "stSTXbtc"
+      ],
+      "contracts": [
+        {
+          "id": "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.stacking-dao-core-stx-v2",
+          "role": "stSTX core (deposit / withdraw)",
+          "found": true,
+          "blockHeight": 8712018,
+          "deployedAt": "2026-08-06T14:33:10.000Z",
+          "sourceBytes": 8462,
+          "txTotal": 1998
+        },
+        {
+          "id": "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.stacking-dao-core-ststxbtc-v2",
+          "role": "stSTXbtc core",
+          "found": true,
+          "blockHeight": 8712020,
+          "deployedAt": "2026-08-06T14:33:10.000Z",
+          "sourceBytes": 8079,
+          "txTotal": 1345
+        },
+        {
+          "id": "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.stacking-dao-core-stbtc-v1",
+          "role": "stBTC core",
+          "found": true,
+          "blockHeight": 8666706,
+          "deployedAt": "2026-07-30T11:31:10.000Z",
+          "sourceBytes": 8860,
+          "txTotal": 664
+        },
+        {
+          "id": "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.ststx-token",
+          "role": "stSTX token",
+          "found": true,
+          "blockHeight": 132118,
+          "deployedAt": "2023-12-15T18:47:07.000Z",
+          "sourceBytes": 2168,
+          "txTotal": 5608
+        }
+      ],
+      "hasCollateral": false,
+      "metrics": {
+        "tvlUsd": 48429541.67883,
+        "borrowedUsd": null,
+        "utilization": null,
+        "tvlChange24h": -0.03593924932837598,
+        "tvlChange7d": -0.024176007695804115,
+        "tvlChange30d": -0.22645489743210787,
+        "tx7d": 137,
+        "uniqueSenders7d": 86,
+        "activitySampled": false,
+        "tokens": {
+          "STX": 14485421.9229,
+          "SBTC": 33944119.75594
+        },
+        "tvlSource": "DefiLlama",
+        "tvlFetchedAt": "2027-01-01T07:10:19.072Z",
+        "tvlAsOf": "2027-01-01T06:13:59.000Z"
+      },
+      "dataQuality": {
+        "excludedTvlPoints": 1,
+        "note": "1 daily point(s) below 5% of the 90-day median were excluded as adapter outliers.",
+        "activitySampled": false,
+        "warnings": []
+      },
+      "score": {
+        "slug": "stackingdao",
+        "computedAt": "2027-01-01T07:14:48.311Z",
+        "methodologyVersion": "1.0.0",
+        "overall": 63,
+        "band": "Moderate",
+        "components": [
+          {
+            "key": "liquidity",
+            "label": "Liquidity Health",
+            "weight": 0.3,
+            "score": 53.3,
+            "factors": [
+              {
+                "key": "depth",
+                "label": "Liquidity depth (TVL)",
+                "value": "$48.4M",
+                "raw": 48429541.67883,
+                "score": 67.1,
+                "weight": 0.5,
+                "explanation": "Mid-sized liquidity ($48.4M): adequate for normal flows, thinner under stress."
+              },
+              {
+                "key": "trend30d",
+                "label": "30-day TVL trend",
+                "value": "-22.6%",
+                "raw": -0.22645489743210787,
+                "score": 27.4,
+                "weight": 0.25,
+                "explanation": "TVL declined −22.6% over 30 days, signalling capital leaving."
+              },
+              {
+                "key": "stability",
+                "label": "30-day stability (drawdown, volatility)",
+                "value": "dd 29.9% · vol 3.8%/d",
+                "raw": 0.29945706139557643,
+                "score": 51.5,
+                "weight": 0.25,
+                "explanation": "A 30% drawdown inside 30 days shows unstable capital."
+              }
+            ],
+            "note": "1 daily point(s) below 5% of the 90-day median were excluded as adapter outliers.",
+            "explanation": "Mid-sized liquidity ($48.4M): adequate for normal flows, thinner under stress. TVL declined −22.6% over 30 days, signalling capital leaving. A 30% drawdown inside 30 days shows unstable capital."
+          },
+          {
+            "key": "activity",
+            "label": "Protocol Activity",
+            "weight": 0.25,
+            "score": 49.6,
+            "factors": [
+              {
+                "key": "tx7d",
+                "label": "Transactions, 7 days",
+                "value": "137",
+                "raw": 137,
+                "score": 38,
+                "weight": 0.4,
+                "explanation": "137 transactions in 7 days: moderate usage."
+              },
+              {
+                "key": "senders7d",
+                "label": "Unique senders, 7 days",
+                "value": "86",
+                "raw": 86,
+                "score": 45.9,
+                "weight": 0.35,
+                "explanation": "86 distinct addresses interacted: a modest user base."
+              },
+              {
+                "key": "trend7d",
+                "label": "7-day transaction trend vs prior week",
+                "value": "+5.4%",
+                "raw": 0.05384615384615388,
+                "score": 64.5,
+                "weight": 0.15,
+                "explanation": "Weekly transactions stable (+5.4%) versus the prior week."
+              },
+              {
+                "key": "success",
+                "label": "Transaction success rate",
+                "value": "96.4%",
+                "raw": 0.9635036496350365,
+                "score": 86.8,
+                "weight": 0.1,
+                "explanation": "96% of transactions succeeded."
+              }
+            ],
+            "explanation": "137 transactions in 7 days: moderate usage. 86 distinct addresses interacted: a modest user base. Weekly transactions stable (+5.4%) versus the prior week."
+          },
+          {
+            "key": "collateral",
+            "label": "Collateral Health",
+            "weight": 0.25,
+            "score": null,
+            "factors": [],
+            "note": "Not applicable: protocol has no collateralised borrowing. Weight redistributed.",
+            "explanation": "Not applicable: protocol has no collateralised borrowing. Weight redistributed."
+          },
+          {
+            "key": "transparency",
+            "label": "Security & Transparency",
+            "weight": 0.2,
+            "score": 95,
+            "factors": [
+              {
+                "key": "source",
+                "label": "Contract source verifiable on-chain",
+                "value": "4/4 contracts",
+                "raw": 1,
+                "score": 100,
+                "weight": 0.2,
+                "explanation": "All tracked contracts are found on-chain with readable Clarity source."
+              },
+              {
+                "key": "audits",
+                "label": "Public audits listed",
+                "value": "5",
+                "raw": 5,
+                "score": 100,
+                "weight": 0.25,
+                "explanation": "5 public audits listed."
+              },
+              {
+                "key": "github",
+                "label": "Public source repository",
+                "value": "yes",
+                "raw": 1,
+                "score": 100,
+                "weight": 0.15,
+                "explanation": "Source repository is public."
+              },
+              {
+                "key": "docs",
+                "label": "Public documentation",
+                "value": "yes",
+                "raw": 1,
+                "score": 100,
+                "weight": 0.1,
+                "explanation": "Public documentation is available."
+              },
+              {
+                "key": "age",
+                "label": "Oldest tracked contract age",
+                "value": "37 months",
+                "raw": 36.54793785665182,
+                "score": 100,
+                "weight": 0.15,
+                "explanation": "Contracts have been live for 37 months."
+              },
+              {
+                "key": "governance",
+                "label": "Governance / upgrade control",
+                "value": "governance-contract",
+                "raw": null,
+                "note": "SP4SZE494VC2YC5JYG7AYFQ44F5Q4PYV7DVMDPBG.dao-multisig observed on-chain (propose/execute)",
+                "score": 100,
+                "weight": 0.1,
+                "explanation": "Upgrades are controlled by an on-chain governance contract or DAO."
+              },
+              {
+                "key": "bounty",
+                "label": "Bug bounty programme",
+                "value": "no",
+                "raw": 0,
+                "score": 0,
+                "weight": 0.05,
+                "explanation": "No public bug bounty programme."
+              }
+            ],
+            "explanation": "Strong public information: contract source verifiable on-chain, public audits listed, public source repository. No public bug bounty programme."
+          }
+        ],
+        "effectiveWeights": {
+          "liquidity": 40,
+          "activity": 33.33,
+          "collateral": 0,
+          "transparency": 26.669999999999998
+        }
+      },
+      "delta7d": -1,
+      "tvlHistory": [
+        {
+          "date": "2026-10-04",
+          "tvlUsd": 45237158
+        },
+        {
+          "date": "2026-10-05",
+          "tvlUsd": 45884636
+        },
+        {
+          "date": "2026-10-06",
+          "tvlUsd": 56608738
+        },
+        {
+          "date": "2026-10-07",
+          "tvlUsd": 57500635
+        },
+        {
+          "date": "2026-10-08",
+          "tvlUsd": 82785163
+        },
+        {
+          "date": "2026-10-09",
+          "tvlUsd": 83156871
+        },
+        {
+          "date": "2026-10-10",
+          "tvlUsd": 84134667
+        },
+        {
+          "date": "2026-10-11",
+          "tvlUsd": 84824221
+        },
+        {
+          "date": "2026-10-12",
+          "tvlUsd": 85043924
+        },
+        {
+          "date": "2026-10-13",
+          "tvlUsd": 85147230
+        },
+        {
+          "date": "2026-10-14",
+          "tvlUsd": 87495038
+        },
+        {
+          "date": "2026-10-15",
+          "tvlUsd": 85967507
+        },
+        {
+          "date": "2026-10-16",
+          "tvlUsd": 86899326
+        },
+        {
+          "date": "2026-10-17",
+          "tvlUsd": 82888157
+        },
+        {
+          "date": "2026-10-18",
+          "tvlUsd": 81164068
+        },
+        {
+          "date": "2026-10-19",
+          "tvlUsd": 80661664
+        },
+        {
+          "date": "2026-10-20",
+          "tvlUsd": 80517532
+        },
+        {
+          "date": "2026-10-21",
+          "tvlUsd": 81183296
+        },
+        {
+          "date": "2026-10-22",
+          "tvlUsd": 91927571
+        },
+        {
+          "date": "2026-10-23",
+          "tvlUsd": 77116564
+        },
+        {
+          "date": "2026-10-24",
+          "tvlUsd": 75811168
+        },
+        {
+          "date": "2026-10-25",
+          "tvlUsd": 75279515
+        },
+        {
+          "date": "2026-10-26",
+          "tvlUsd": 74999414
+        },
+        {
+          "date": "2026-10-27",
+          "tvlUsd": 74902255
+        },
+        {
+          "date": "2026-10-28",
+          "tvlUsd": 75310124
+        },
+        {
+          "date": "2026-10-29",
+          "tvlUsd": 75328993
+        },
+        {
+          "date": "2026-10-30",
+          "tvlUsd": 69737094
+        },
+        {
+          "date": "2026-10-31",
+          "tvlUsd": 74533571
+        },
+        {
+          "date": "2026-11-01",
+          "tvlUsd": 75185473
+        },
+        {
+          "date": "2026-11-02",
+          "tvlUsd": 79362871
+        },
+        {
+          "date": "2026-11-03",
+          "tvlUsd": 74891974
+        },
+        {
+          "date": "2026-11-04",
+          "tvlUsd": 74661226
+        },
+        {
+          "date": "2026-11-05",
+          "tvlUsd": 79541951
+        },
+        {
+          "date": "2026-11-06",
+          "tvlUsd": 75276753
+        },
+        {
+          "date": "2026-11-07",
+          "tvlUsd": 76652181
+        },
+        {
+          "date": "2026-11-08",
+          "tvlUsd": 72492133
+        },
+        {
+          "date": "2026-11-09",
+          "tvlUsd": 73006710
+        },
+        {
+          "date": "2026-11-10",
+          "tvlUsd": 69815602
+        },
+        {
+          "date": "2026-11-11",
+          "tvlUsd": 72078136
+        },
+        {
+          "date": "2026-11-12",
+          "tvlUsd": 70731987
+        },
+        {
+          "date": "2026-11-13",
+          "tvlUsd": 68876003
+        },
+        {
+          "date": "2026-11-14",
+          "tvlUsd": 67956934
+        },
+        {
+          "date": "2026-11-15",
+          "tvlUsd": 61878274
+        },
+        {
+          "date": "2026-11-16",
+          "tvlUsd": 61010220
+        },
+        {
+          "date": "2026-11-17",
+          "tvlUsd": 61811189
+        },
+        {
+          "date": "2026-11-18",
+          "tvlUsd": 63815368
+        },
+        {
+          "date": "2026-11-19",
+          "tvlUsd": 62927148
+        },
+        {
+          "date": "2026-11-20",
+          "tvlUsd": 62301694
+        },
+        {
+          "date": "2026-11-21",
+          "tvlUsd": 58864559
+        },
+        {
+          "date": "2026-11-22",
+          "tvlUsd": 57466659
+        },
+        {
+          "date": "2026-11-23",
+          "tvlUsd": 57240893
+        },
+        {
+          "date": "2026-11-24",
+          "tvlUsd": 57653074
+        },
+        {
+          "date": "2026-11-25",
+          "tvlUsd": 54617280
+        },
+        {
+          "date": "2026-11-26",
+          "tvlUsd": 54659704
+        },
+        {
+          "date": "2026-11-27",
+          "tvlUsd": 60389317
+        },
+        {
+          "date": "2026-11-28",
+          "tvlUsd": 59312057
+        },
+        {
+          "date": "2026-11-29",
+          "tvlUsd": 62716641
+        },
+        {
+          "date": "2026-11-30",
+          "tvlUsd": 62356491
+        },
+        {
+          "date": "2026-12-01",
+          "tvlUsd": 62414986
+        },
+        {
+          "date": "2026-12-02",
+          "tvlUsd": 62607263
+        },
+        {
+          "date": "2026-12-03",
+          "tvlUsd": 61691018
+        },
+        {
+          "date": "2026-12-04",
+          "tvlUsd": 59292656
+        },
+        {
+          "date": "2026-12-05",
+          "tvlUsd": 54760848
+        },
+        {
+          "date": "2026-12-06",
+          "tvlUsd": 47778191
+        },
+        {
+          "date": "2026-12-07",
+          "tvlUsd": 49812798
+        },
+        {
+          "date": "2026-12-08",
+          "tvlUsd": 50422325
+        },
+        {
+          "date": "2026-12-09",
+          "tvlUsd": 50395906
+        },
+        {
+          "date": "2026-12-10",
+          "tvlUsd": 50412878
+        },
+        {
+          "date": "2026-12-11",
+          "tvlUsd": 49578101
+        },
+        {
+          "date": "2026-12-12",
+          "tvlUsd": 49151836
+        },
+        {
+          "date": "2026-12-13",
+          "tvlUsd": 48999352
+        },
+        {
+          "date": "2026-12-14",
+          "tvlUsd": 48605216
+        },
+        {
+          "date": "2026-12-15",
+          "tvlUsd": 46430256
+        },
+        {
+          "date": "2026-12-16",
+          "tvlUsd": 45199749
+        },
+        {
+          "date": "2026-12-17",
+          "tvlUsd": 43859076
+        },
+        {
+          "date": "2026-12-18",
+          "tvlUsd": 46085065
+        },
+        {
+          "date": "2026-12-19",
+          "tvlUsd": 47887132
+        },
+        {
+          "date": "2026-12-20",
+          "tvlUsd": 47709066
+        },
+        {
+          "date": "2026-12-21",
+          "tvlUsd": 47158531
+        },
+        {
+          "date": "2026-12-22",
+          "tvlUsd": 46302756
+        },
+        {
+          "date": "2026-12-23",
+          "tvlUsd": 47997902
+        },
+        {
+          "date": "2026-12-24",
+          "tvlUsd": 47052027
+        },
+        {
+          "date": "2026-12-25",
+          "tvlUsd": 49629382
+        },
+        {
+          "date": "2026-12-26",
+          "tvlUsd": 50207180
+        },
+        {
+          "date": "2026-12-27",
+          "tvlUsd": 48955002
+        },
+        {
+          "date": "2026-12-28",
+          "tvlUsd": 48740078
+        },
+        {
+          "date": "2026-12-29",
+          "tvlUsd": 48590156
+        },
+        {
+          "date": "2026-12-30",
+          "tvlUsd": 47578655
+        },
+        {
+          "date": "2026-12-31",
+          "tvlUsd": 50234948
+        },
+        {
+          "date": "2027-01-01",
+          "tvlUsd": 48429541
+        }
+      ],
+      "liquidityScoreHistory": [
+        {
+          "date": "2026-10-04",
+          "score": 73
+        },
+        {
+          "date": "2026-10-05",
+          "score": 73
+        },
+        {
+          "date": "2026-10-06",
+          "score": 74.3
+        },
+        {
+          "date": "2026-10-07",
+          "score": 74.4
+        },
+        {
+          "date": "2026-10-08",
+          "score": 74.2
+        },
+        {
+          "date": "2026-10-09",
+          "score": 74.8
+        },
+        {
+          "date": "2026-10-10",
+          "score": 75
+        },
+        {
+          "date": "2026-10-11",
+          "score": 76.5
+        },
+        {
+          "date": "2026-10-12",
+          "score": 76.5
+        },
+        {
+          "date": "2026-10-13",
+          "score": 76.5
+        },
+        {
+          "date": "2026-10-14",
+          "score": 76.7
+        },
+        {
+          "date": "2026-10-15",
+          "score": 76.6
+        },
+        {
+          "date": "2026-10-16",
+          "score": 76.8
+        },
+        {
+          "date": "2026-10-17",
+          "score": 76.5
+        },
+        {
+          "date": "2026-10-18",
+          "score": 76.3
+        },
+        {
+          "date": "2026-10-19",
+          "score": 76.3
+        },
+        {
+          "date": "2026-10-20",
+          "score": 76.3
+        },
+        {
+          "date": "2026-10-21",
+          "score": 76.3
+        },
+        {
+          "date": "2026-10-22",
+          "score": 76.9
+        },
+        {
+          "date": "2026-10-23",
+          "score": 73.4
+        },
+        {
+          "date": "2026-10-24",
+          "score": 72.9
+        },
+        {
+          "date": "2026-10-25",
+          "score": 72.6
+        },
+        {
+          "date": "2026-10-26",
+          "score": 72.5
+        },
+        {
+          "date": "2026-10-27",
+          "score": 72.5
+        },
+        {
+          "date": "2026-10-28",
+          "score": 72.5
+        },
+        {
+          "date": "2026-10-29",
+          "score": 72.6
+        },
+        {
+          "date": "2026-10-30",
+          "score": 70.1
+        },
+        {
+          "date": "2026-10-31",
+          "score": 70.6
+        },
+        {
+          "date": "2026-11-01",
+          "score": 70.7
+        },
+        {
+          "date": "2026-11-02",
+          "score": 70.9
+        },
+        {
+          "date": "2026-11-03",
+          "score": 70.6
+        },
+        {
+          "date": "2026-11-04",
+          "score": 70.5
+        },
+        {
+          "date": "2026-11-05",
+          "score": 70.5
+        },
+        {
+          "date": "2026-11-06",
+          "score": 69.4
+        },
+        {
+          "date": "2026-11-07",
+          "score": 62.1
+        },
+        {
+          "date": "2026-11-08",
+          "score": 59.4
+        },
+        {
+          "date": "2026-11-09",
+          "score": 59.3
+        },
+        {
+          "date": "2026-11-10",
+          "score": 57
+        },
+        {
+          "date": "2026-11-11",
+          "score": 58.2
+        },
+        {
+          "date": "2026-11-12",
+          "score": 57.3
+        },
+        {
+          "date": "2026-11-13",
+          "score": 55.3
+        },
+        {
+          "date": "2026-11-14",
+          "score": 55
+        },
+        {
+          "date": "2026-11-15",
+          "score": 51
+        },
+        {
+          "date": "2026-11-16",
+          "score": 51.3
+        },
+        {
+          "date": "2026-11-17",
+          "score": 52.1
+        },
+        {
+          "date": "2026-11-18",
+          "score": 52.9
+        },
+        {
+          "date": "2026-11-19",
+          "score": 52.6
+        },
+        {
+          "date": "2026-11-20",
+          "score": 52.2
+        },
+        {
+          "date": "2026-11-21",
+          "score": 48.8
+        },
+        {
+          "date": "2026-11-22",
+          "score": 54
+        },
+        {
+          "date": "2026-11-23",
+          "score": 54.1
+        },
+        {
+          "date": "2026-11-24",
+          "score": 54.4
+        },
+        {
+          "date": "2026-11-25",
+          "score": 52.4
+        },
+        {
+          "date": "2026-11-26",
+          "score": 52.5
+        },
+        {
+          "date": "2026-11-27",
+          "score": 54.3
+        },
+        {
+          "date": "2026-11-28",
+          "score": 53.8
+        },
+        {
+          "date": "2026-11-29",
+          "score": 58.8
+        },
+        {
+          "date": "2026-11-30",
+          "score": 56.3
+        },
+        {
+          "date": "2026-12-01",
+          "score": 56
+        },
+        {
+          "date": "2026-12-02",
+          "score": 54.6
+        },
+        {
+          "date": "2026-12-03",
+          "score": 56
+        },
+        {
+          "date": "2026-12-04",
+          "score": 54.5
+        },
+        {
+          "date": "2026-12-05",
+          "score": 51.5
+        },
+        {
+          "date": "2026-12-06",
+          "score": 47.6
+        },
+        {
+          "date": "2026-12-07",
+          "score": 48.1
+        },
+        {
+          "date": "2026-12-08",
+          "score": 50
+        },
+        {
+          "date": "2026-12-09",
+          "score": 49.8
+        },
+        {
+          "date": "2026-12-10",
+          "score": 50.9
+        },
+        {
+          "date": "2026-12-11",
+          "score": 50
+        },
+        {
+          "date": "2026-12-12",
+          "score": 50.4
+        },
+        {
+          "date": "2026-12-13",
+          "score": 51.2
+        },
+        {
+          "date": "2026-12-14",
+          "score": 51.4
+        },
+        {
+          "date": "2026-12-15",
+          "score": 52.8
+        },
+        {
+          "date": "2026-12-16",
+          "score": 52
+        },
+        {
+          "date": "2026-12-17",
+          "score": 50.6
+        },
+        {
+          "date": "2026-12-18",
+          "score": 51.1
+        },
+        {
+          "date": "2026-12-19",
+          "score": 52.4
+        },
+        {
+          "date": "2026-12-20",
+          "score": 52.6
+        },
+        {
+          "date": "2026-12-21",
+          "score": 53.5
+        },
+        {
+          "date": "2026-12-22",
+          "score": 53.6
+        },
+        {
+          "date": "2026-12-23",
+          "score": 55.1
+        },
+        {
+          "date": "2026-12-24",
+          "score": 54
+        },
+        {
+          "date": "2026-12-25",
+          "score": 58.3
+        },
+        {
+          "date": "2026-12-26",
+          "score": 58.8
+        },
+        {
+          "date": "2026-12-27",
+          "score": 54.5
+        },
+        {
+          "date": "2026-12-28",
+          "score": 54.9
+        },
+        {
+          "date": "2026-12-29",
+          "score": 53.5
+        },
+        {
+          "date": "2026-12-30",
+          "score": 53.1
+        },
+        {
+          "date": "2026-12-31",
+          "score": 54.4
+        },
+        {
+          "date": "2027-01-01",
+          "score": 53.3
+        }
+      ],
+      "scoreHistory": [
+        {
+          "date": "2026-09-18",
+          "overall": 65,
+          "liquidity": 63.9,
+          "activity": 43.2,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-09-19",
+          "overall": 66,
+          "liquidity": 64.8,
+          "activity": 44.6,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-09-20",
+          "overall": 67,
+          "liquidity": 65.3,
+          "activity": 47,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-09-21",
+          "overall": 68,
+          "liquidity": 65.8,
+          "activity": 49.6,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-09-22",
+          "overall": 71,
+          "liquidity": 65.7,
+          "activity": 56.9,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-09-23",
+          "overall": 71,
+          "liquidity": 65.3,
+          "activity": 57.2,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-09-24",
+          "overall": 71,
+          "liquidity": 65.3,
+          "activity": 59.2,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-09-25",
+          "overall": 71,
+          "liquidity": 65.5,
+          "activity": 58.9,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-09-26",
+          "overall": 71,
+          "liquidity": 65.6,
+          "activity": 59.3,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-09-27",
+          "overall": 71,
+          "liquidity": 65.7,
+          "activity": 58.2,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-09-28",
+          "overall": 69,
+          "liquidity": 65.3,
+          "activity": 53.9,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-09-29",
+          "overall": 67,
+          "liquidity": 65.4,
+          "activity": 47.4,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-09-30",
+          "overall": 67,
+          "liquidity": 65.9,
+          "activity": 46.5,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-01",
+          "overall": 68,
+          "liquidity": 66.9,
+          "activity": 46.3,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-02",
+          "overall": 70,
+          "liquidity": 72.7,
+          "activity": 46.9,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-03",
+          "overall": 70,
+          "liquidity": 72.9,
+          "activity": 46.9,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-04",
+          "overall": 71,
+          "liquidity": 73,
+          "activity": 48.6,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-05",
+          "overall": 71,
+          "liquidity": 65.5,
+          "activity": 56.9,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-06",
+          "overall": 76,
+          "liquidity": 74.3,
+          "activity": 62.1,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-07",
+          "overall": 76,
+          "liquidity": 74.1,
+          "activity": 64,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-08",
+          "overall": 76,
+          "liquidity": 75,
+          "activity": 63.4,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-09",
+          "overall": 76,
+          "liquidity": 75,
+          "activity": 62.3,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-10",
+          "overall": 76,
+          "liquidity": 75.1,
+          "activity": 61.4,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-11",
+          "overall": 76,
+          "liquidity": 76.5,
+          "activity": 61.5,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-12",
+          "overall": 75,
+          "liquidity": 76.4,
+          "activity": 57.2,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-13",
+          "overall": 71,
+          "liquidity": 76.7,
+          "activity": 44.2,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-14",
+          "overall": 70,
+          "liquidity": 76.6,
+          "activity": 42.3,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-15",
+          "overall": 71,
+          "liquidity": 76.5,
+          "activity": 44.4,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-16",
+          "overall": 71,
+          "liquidity": 76.5,
+          "activity": 46.1,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-17",
+          "overall": 71,
+          "liquidity": 76.3,
+          "activity": 46.7,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-18",
+          "overall": 70,
+          "liquidity": 76.1,
+          "activity": 42.9,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-19",
+          "overall": 75,
+          "liquidity": 76.3,
+          "activity": 56.2,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-20",
+          "overall": 76,
+          "liquidity": 76.3,
+          "activity": 59.5,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-21",
+          "overall": 76,
+          "liquidity": 76.5,
+          "activity": 60.7,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-22",
+          "overall": 77,
+          "liquidity": 76,
+          "activity": 62.5,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-23",
+          "overall": 76,
+          "liquidity": 73.1,
+          "activity": 64.8,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-24",
+          "overall": 76,
+          "liquidity": 72.5,
+          "activity": 64.7,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-25",
+          "overall": 77,
+          "liquidity": 72.6,
+          "activity": 66.6,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-26",
+          "overall": 75,
+          "liquidity": 72.2,
+          "activity": 61.2,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-27",
+          "overall": 74,
+          "liquidity": 72.5,
+          "activity": 60.3,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-28",
+          "overall": 75,
+          "liquidity": 72.5,
+          "activity": 60.6,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-29",
+          "overall": 72,
+          "liquidity": 71.3,
+          "activity": 55.1,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-30",
+          "overall": 71,
+          "liquidity": 71,
+          "activity": 51.3,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-10-31",
+          "overall": 71,
+          "liquidity": 70.7,
+          "activity": 51.9,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-01",
+          "overall": 71,
+          "liquidity": 70.9,
+          "activity": 51,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-02",
+          "overall": 72,
+          "liquidity": 70.6,
+          "activity": 54,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-03",
+          "overall": 72,
+          "liquidity": 70.6,
+          "activity": 55.4,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-04",
+          "overall": 72,
+          "liquidity": 70.9,
+          "activity": 54.1,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-05",
+          "overall": 72,
+          "liquidity": 69.8,
+          "activity": 55.8,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-06",
+          "overall": 73,
+          "liquidity": 69.2,
+          "activity": 59.9,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-07",
+          "overall": 70,
+          "liquidity": 61.1,
+          "activity": 61.9,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-08",
+          "overall": 70,
+          "liquidity": 59.4,
+          "activity": 62.3,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-09",
+          "overall": 70,
+          "liquidity": 59.6,
+          "activity": 61.1,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-10",
+          "overall": 70,
+          "liquidity": 58.9,
+          "activity": 62,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-11",
+          "overall": 69,
+          "liquidity": 57.2,
+          "activity": 61.3,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-12",
+          "overall": 67,
+          "liquidity": 55.2,
+          "activity": 59.2,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-13",
+          "overall": 66,
+          "liquidity": 55,
+          "activity": 55.4,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-14",
+          "overall": 64,
+          "liquidity": 52.8,
+          "activity": 52.6,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-15",
+          "overall": 63,
+          "liquidity": 49.6,
+          "activity": 52,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-16",
+          "overall": 64,
+          "liquidity": 52,
+          "activity": 52.3,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-17",
+          "overall": 62,
+          "liquidity": 52.5,
+          "activity": 47.5,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-18",
+          "overall": 62,
+          "liquidity": 52.5,
+          "activity": 47.6,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-19",
+          "overall": 63,
+          "liquidity": 52.5,
+          "activity": 49.5,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-20",
+          "overall": 62,
+          "liquidity": 49.8,
+          "activity": 51.5,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-21",
+          "overall": 62,
+          "liquidity": 48.7,
+          "activity": 52.2,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-22",
+          "overall": 64,
+          "liquidity": 54.1,
+          "activity": 52.1,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-23",
+          "overall": 64,
+          "liquidity": 54.3,
+          "activity": 52.1,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-24",
+          "overall": 64,
+          "liquidity": 52.4,
+          "activity": 51.7,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-25",
+          "overall": 64,
+          "liquidity": 52.5,
+          "activity": 52.6,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-26",
+          "overall": 64,
+          "liquidity": 54.5,
+          "activity": 52,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-27",
+          "overall": 64,
+          "liquidity": 53.8,
+          "activity": 51.9,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-28",
+          "overall": 64,
+          "liquidity": 55.7,
+          "activity": 50.2,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-29",
+          "overall": 65,
+          "liquidity": 58.8,
+          "activity": 49.7,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-11-30",
+          "overall": 64,
+          "liquidity": 56.1,
+          "activity": 49.3,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-01",
+          "overall": 64,
+          "liquidity": 56,
+          "activity": 49.7,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-02",
+          "overall": 64,
+          "liquidity": 54.5,
+          "activity": 50.4,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-03",
+          "overall": 64,
+          "liquidity": 55.6,
+          "activity": 48.3,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-04",
+          "overall": 62,
+          "liquidity": 53,
+          "activity": 45.5,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-05",
+          "overall": 59,
+          "liquidity": 45.3,
+          "activity": 48.1,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-06",
+          "overall": 62,
+          "liquidity": 49.5,
+          "activity": 50.3,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-07",
+          "overall": 62,
+          "liquidity": 48.3,
+          "activity": 51.1,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-08",
+          "overall": 63,
+          "liquidity": 50.1,
+          "activity": 51.5,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-09",
+          "overall": 62,
+          "liquidity": 49.7,
+          "activity": 49.3,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-10",
+          "overall": 62,
+          "liquidity": 50.5,
+          "activity": 49.4,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-11",
+          "overall": 62,
+          "liquidity": 49.8,
+          "activity": 49.2,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-12",
+          "overall": 60,
+          "liquidity": 50.4,
+          "activity": 42.9,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-13",
+          "overall": 59,
+          "liquidity": 51.4,
+          "activity": 39.9,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-14",
+          "overall": 59,
+          "liquidity": 51.1,
+          "activity": 38.5,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-15",
+          "overall": 59,
+          "liquidity": 52.9,
+          "activity": 38.5,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-16",
+          "overall": 60,
+          "liquidity": 50.2,
+          "activity": 42.4,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-17",
+          "overall": 61,
+          "liquidity": 52.2,
+          "activity": 44.8,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-18",
+          "overall": 62,
+          "liquidity": 51.6,
+          "activity": 46.7,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-19",
+          "overall": 63,
+          "liquidity": 52.7,
+          "activity": 49.3,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-20",
+          "overall": 63,
+          "liquidity": 52.8,
+          "activity": 51.1,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-21",
+          "overall": 64,
+          "liquidity": 52.7,
+          "activity": 53.7,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-22",
+          "overall": 65,
+          "liquidity": 57.1,
+          "activity": 51.8,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-23",
+          "overall": 64,
+          "liquidity": 54.3,
+          "activity": 51,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-24",
+          "overall": 63,
+          "liquidity": 54.7,
+          "activity": 46.6,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-25",
+          "overall": 64,
+          "liquidity": 58,
+          "activity": 44.9,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-26",
+          "overall": 63,
+          "liquidity": 57.9,
+          "activity": 44.8,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-27",
+          "overall": 63,
+          "liquidity": 54.6,
+          "activity": 48.7,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-28",
+          "overall": 62,
+          "liquidity": 54.1,
+          "activity": 44.1,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-29",
+          "overall": 62,
+          "liquidity": 52.9,
+          "activity": 45.3,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-30",
+          "overall": 61,
+          "liquidity": 53.7,
+          "activity": 43.8,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2026-12-31",
+          "overall": 63,
+          "liquidity": 53.4,
+          "activity": 47.6,
+          "collateral": null,
+          "transparency": 95
+        },
+        {
+          "date": "2027-01-01",
+          "overall": 63,
+          "liquidity": 53.3,
+          "activity": 49.6,
+          "collateral": null,
+          "transparency": 95
+        }
+      ],
+      "events": []
     },
     {
       "slug": "alex",
@@ -4640,32 +4681,32 @@
           "blockHeight": 152429,
           "deployedAt": "2024-06-02T10:07:20.000Z",
           "sourceBytes": 5222,
-          "txTotal": 635464
+          "txTotal": 635554
         }
       ],
       "hasCollateral": false,
       "metrics": {
-        "tvlUsd": 532027.50887,
+        "tvlUsd": 524106.74173,
         "borrowedUsd": null,
         "utilization": null,
-        "tvlChange24h": 0.027828185513394922,
-        "tvlChange7d": 0.016740004873219878,
-        "tvlChange30d": -0.30744341523389496,
-        "tx7d": 1073,
-        "uniqueSenders7d": 154,
+        "tvlChange24h": -0.04813262818079616,
+        "tvlChange7d": -0.047558335656405756,
+        "tvlChange30d": -0.33215072259572254,
+        "tx7d": 1110,
+        "uniqueSenders7d": 163,
         "activitySampled": false,
         "tokens": {
-          "ALEX": 66823.20511,
-          "WSTX": 156762.10244,
-          "WBTC": 271611.45496,
-          "STX": 36478.67711,
+          "ALEX": 61541.24437,
+          "WSTX": 155346.06384,
+          "WBTC": 271779.51316,
+          "STX": 35088.10702,
           "USDH": 16.69171,
-          "STSTX": 40.35493,
-          "SBTC": 295.02261
+          "STSTX": 39.91649,
+          "SBTC": 295.20515
         },
         "tvlSource": "DefiLlama",
-        "tvlFetchedAt": "2026-12-31T19:58:47.793Z",
-        "tvlAsOf": "2026-12-31T16:44:47.000Z"
+        "tvlFetchedAt": "2027-01-01T07:11:17.147Z",
+        "tvlAsOf": "2027-01-01T05:42:11.000Z"
       },
       "dataQuality": {
         "excludedTvlPoints": 0,
@@ -4677,7 +4718,7 @@
       },
       "score": {
         "slug": "alex",
-        "computedAt": "2026-12-31T20:03:01.352Z",
+        "computedAt": "2027-01-01T07:14:48.311Z",
         "methodologyVersion": "1.0.0",
         "overall": 52,
         "band": "Elevated",
@@ -4686,61 +4727,61 @@
             "key": "liquidity",
             "label": "Liquidity Health",
             "weight": 0.3,
-            "score": 23.9,
+            "score": 23.1,
             "factors": [
               {
                 "key": "depth",
                 "label": "Liquidity depth (TVL)",
-                "value": "$532K",
-                "raw": 532027.50887,
-                "score": 18.1,
+                "value": "$524K",
+                "raw": 524106.74173,
+                "score": 18,
                 "weight": 0.5,
-                "explanation": "Thin liquidity ($532K) limits exit capacity under stress."
+                "explanation": "Thin liquidity ($524K) limits exit capacity under stress."
               },
               {
                 "key": "trend30d",
                 "label": "30-day TVL trend",
-                "value": "-30.7%",
-                "raw": -0.30744341523389496,
-                "score": 19.3,
+                "value": "-33.2%",
+                "raw": -0.33215072259572254,
+                "score": 16.8,
                 "weight": 0.25,
-                "explanation": "TVL declined −30.7% over 30 days, signalling capital leaving."
+                "explanation": "TVL declined −33.2% over 30 days, signalling capital leaving."
               },
               {
                 "key": "stability",
                 "label": "30-day stability (drawdown, volatility)",
-                "value": "dd 37.5% · vol 5.1%/d",
+                "value": "dd 37.5% · vol 5.3%/d",
                 "raw": 0.37452342603164246,
-                "score": 40,
+                "score": 39.5,
                 "weight": 0.25,
                 "explanation": "A 37% drawdown inside 30 days shows unstable capital."
               }
             ],
-            "explanation": "Thin liquidity ($532K) limits exit capacity under stress. TVL declined −30.7% over 30 days, signalling capital leaving. A 37% drawdown inside 30 days shows unstable capital."
+            "explanation": "Thin liquidity ($524K) limits exit capacity under stress. TVL declined −33.2% over 30 days, signalling capital leaving. A 37% drawdown inside 30 days shows unstable capital."
           },
           {
             "key": "activity",
             "label": "Protocol Activity",
             "weight": 0.25,
-            "score": 66.4,
+            "score": 67,
             "factors": [
               {
                 "key": "tx7d",
                 "label": "Transactions, 7 days",
-                "value": "1,073",
-                "raw": 1073,
-                "score": 67.7,
+                "value": "1,110",
+                "raw": 1110,
+                "score": 68.2,
                 "weight": 0.4,
-                "explanation": "1,073 transactions in 7 days: sustained usage."
+                "explanation": "1,110 transactions in 7 days: sustained usage."
               },
               {
                 "key": "senders7d",
                 "label": "Unique senders, 7 days",
-                "value": "154",
-                "raw": 154,
-                "score": 55.2,
+                "value": "163",
+                "raw": 163,
+                "score": 56.1,
                 "weight": 0.35,
-                "explanation": "154 distinct addresses interacted: a modest user base."
+                "explanation": "163 distinct addresses interacted: a modest user base."
               },
               {
                 "key": "trend7d",
@@ -4762,7 +4803,7 @@
                 "explanation": "100% of transactions succeeded."
               }
             ],
-            "explanation": "1,073 transactions in 7 days: sustained usage. 154 distinct addresses interacted: a modest user base. Prior week not covered; trend excluded from the score."
+            "explanation": "1,110 transactions in 7 days: sustained usage. 163 distinct addresses interacted: a modest user base. Prior week not covered; trend excluded from the score."
           },
           {
             "key": "collateral",
@@ -4819,7 +4860,7 @@
                 "key": "age",
                 "label": "Oldest tracked contract age",
                 "value": "31 months",
-                "raw": 30.95971331657298,
+                "raw": 30.97503906516158,
                 "score": 100,
                 "weight": 0.15,
                 "explanation": "Contracts have been live for 31 months."
@@ -4854,12 +4895,8 @@
           "transparency": 26.669999999999998
         }
       },
-      "delta7d": 1,
+      "delta7d": -4,
       "tvlHistory": [
-        {
-          "date": "2026-10-03",
-          "tvlUsd": 1426805
-        },
         {
           "date": "2026-10-04",
           "tvlUsd": 1449470
@@ -5214,14 +5251,14 @@
         },
         {
           "date": "2026-12-31",
-          "tvlUsd": 532027
+          "tvlUsd": 550609
+        },
+        {
+          "date": "2027-01-01",
+          "tvlUsd": 524106
         }
       ],
       "liquidityScoreHistory": [
-        {
-          "date": "2026-10-03",
-          "score": 56.4
-        },
         {
           "date": "2026-10-04",
           "score": 56.6
@@ -5576,7 +5613,11 @@
         },
         {
           "date": "2026-12-31",
-          "score": 23.9
+          "score": 24.6
+        },
+        {
+          "date": "2027-01-01",
+          "score": 23.1
         }
       ],
       "scoreHistory": [
@@ -6419,13 +6460,21 @@
           "activity": 66.4,
           "collateral": null,
           "transparency": 75
+        },
+        {
+          "date": "2027-01-01",
+          "overall": 52,
+          "liquidity": 23.1,
+          "activity": 67,
+          "collateral": null,
+          "transparency": 75
         }
       ],
       "events": [
         {
-          "id": "ce874c79dff53fe5",
+          "id": "1cd95ff326238977",
           "slug": "alex",
-          "ts": "2026-12-31T20:03:01.352Z",
+          "ts": "2027-01-01T07:14:48.311Z",
           "kind": "transparency",
           "severity": "watch",
           "message": "ALEX: 1 registered contract(s) not found on-chain",
@@ -6482,28 +6531,28 @@
       ],
       "hasCollateral": false,
       "metrics": {
-        "tvlUsd": 1524432.36737,
+        "tvlUsd": 1535603.3247,
         "borrowedUsd": null,
         "utilization": null,
-        "tvlChange24h": -0.06055983912644513,
-        "tvlChange7d": -0.08538576152138078,
-        "tvlChange30d": -0.39142084192847304,
+        "tvlChange24h": 0.023343950181730456,
+        "tvlChange7d": -0.08408149205641034,
+        "tvlChange30d": -0.3901127769825661,
         "tx7d": 21,
         "uniqueSenders7d": 15,
         "activitySampled": false,
         "tokens": {
-          "ABTC": 10968.15933,
-          "BTC": 2703.29729,
-          "USDT": 82.45708,
-          "AEUSDC": 63903.4493,
-          "STX": 1209423.80865,
-          "STSTX": 100421.62778,
+          "STX": 1218570.26105,
+          "ABTC": 11021.21621,
+          "BTC": 2716.3741,
+          "STSTX": 102025.06377,
+          "AEUSDC": 63906.52469,
+          "USDT": 82.46038,
           "USDH": 8861.48874,
-          "SBTC": 128068.07921
+          "SBTC": 128419.93576
         },
         "tvlSource": "DefiLlama",
-        "tvlFetchedAt": "2026-12-31T19:58:19.385Z",
-        "tvlAsOf": "2026-12-31T18:11:23.000Z"
+        "tvlFetchedAt": "2027-01-01T07:10:33.049Z",
+        "tvlAsOf": "2027-01-01T06:40:59.000Z"
       },
       "dataQuality": {
         "excludedTvlPoints": 0,
@@ -6513,52 +6562,52 @@
       },
       "score": {
         "slug": "bitflow",
-        "computedAt": "2026-12-31T20:03:01.352Z",
+        "computedAt": "2027-01-01T07:14:48.311Z",
         "methodologyVersion": "1.0.0",
-        "overall": 41,
+        "overall": 42,
         "band": "Elevated",
         "components": [
           {
             "key": "liquidity",
             "label": "Liquidity Health",
             "weight": 0.3,
-            "score": 26.1,
+            "score": 25.9,
             "factors": [
               {
                 "key": "depth",
                 "label": "Liquidity depth (TVL)",
                 "value": "$1.5M",
-                "raw": 1524432.36737,
-                "score": 29.6,
+                "raw": 1535603.3247,
+                "score": 29.7,
                 "weight": 0.5,
                 "explanation": "Thin liquidity ($1.5M) limits exit capacity under stress."
               },
               {
                 "key": "trend30d",
                 "label": "30-day TVL trend",
-                "value": "-39.1%",
-                "raw": -0.39142084192847304,
-                "score": 10.9,
+                "value": "-39.0%",
+                "raw": -0.3901127769825661,
+                "score": 11,
                 "weight": 0.25,
-                "explanation": "TVL declined −39.1% over 30 days, signalling capital leaving."
+                "explanation": "TVL declined −39.0% over 30 days, signalling capital leaving."
               },
               {
                 "key": "stability",
                 "label": "30-day stability (drawdown, volatility)",
-                "value": "dd 39.5% · vol 6.3%/d",
-                "raw": 0.39454963127241993,
-                "score": 34.1,
+                "value": "dd 40.4% · vol 6.4%/d",
+                "raw": 0.40402518341059507,
+                "score": 33.1,
                 "weight": 0.25,
-                "explanation": "A 39% drawdown inside 30 days shows unstable capital."
+                "explanation": "A 40% drawdown inside 30 days shows unstable capital."
               }
             ],
-            "explanation": "Thin liquidity ($1.5M) limits exit capacity under stress. TVL declined −39.1% over 30 days, signalling capital leaving. A 39% drawdown inside 30 days shows unstable capital."
+            "explanation": "Thin liquidity ($1.5M) limits exit capacity under stress. TVL declined −39.0% over 30 days, signalling capital leaving. A 40% drawdown inside 30 days shows unstable capital."
           },
           {
             "key": "activity",
             "label": "Protocol Activity",
             "weight": 0.25,
-            "score": 22.6,
+            "score": 25.6,
             "factors": [
               {
                 "key": "tx7d",
@@ -6581,11 +6630,11 @@
               {
                 "key": "trend7d",
                 "label": "7-day transaction trend vs prior week",
-                "value": "-87.0%",
-                "raw": -0.8695652173913043,
-                "score": 10,
+                "value": "-36.4%",
+                "raw": -0.36363636363636365,
+                "score": 29.7,
                 "weight": 0.15,
-                "explanation": "Weekly transactions down −87.0% versus the prior week."
+                "explanation": "Weekly transactions down −36.4% versus the prior week."
               },
               {
                 "key": "success",
@@ -6597,7 +6646,7 @@
                 "explanation": "100% of transactions succeeded."
               }
             ],
-            "explanation": "Only 21 transactions in 7 days on the tracked entry points: low direct usage. 15 distinct addresses interacted: activity is concentrated in few users. Weekly transactions down −87.0% versus the prior week."
+            "explanation": "Only 21 transactions in 7 days on the tracked entry points: low direct usage. 15 distinct addresses interacted: activity is concentrated in few users. Weekly transactions down −36.4% versus the prior week."
           },
           {
             "key": "collateral",
@@ -6654,7 +6703,7 @@
                 "key": "age",
                 "label": "Oldest tracked contract age",
                 "value": "36 months",
-                "raw": 35.56349595439723,
+                "raw": 35.57882170260561,
                 "score": 100,
                 "weight": 0.15,
                 "explanation": "Contracts have been live for 36 months."
@@ -6689,12 +6738,8 @@
           "transparency": 26.669999999999998
         }
       },
-      "delta7d": -10,
+      "delta7d": -1,
       "tvlHistory": [
-        {
-          "date": "2026-10-03",
-          "tvlUsd": 3306769
-        },
         {
           "date": "2026-10-04",
           "tvlUsd": 3516813
@@ -7049,14 +7094,14 @@
         },
         {
           "date": "2026-12-31",
-          "tvlUsd": 1524432
+          "tvlUsd": 1500574
+        },
+        {
+          "date": "2027-01-01",
+          "tvlUsd": 1535603
         }
       ],
       "liquidityScoreHistory": [
-        {
-          "date": "2026-10-03",
-          "score": 52.3
-        },
         {
           "date": "2026-10-04",
           "score": 53.4
@@ -7411,7 +7456,11 @@
         },
         {
           "date": "2026-12-31",
-          "score": 26.1
+          "score": 25.5
+        },
+        {
+          "date": "2027-01-01",
+          "score": 25.9
         }
       ],
       "scoreHistory": [
@@ -8254,21 +8303,17 @@
           "activity": 22.6,
           "collateral": null,
           "transparency": 85
+        },
+        {
+          "date": "2027-01-01",
+          "overall": 42,
+          "liquidity": 25.9,
+          "activity": 25.6,
+          "collateral": null,
+          "transparency": 85
         }
       ],
-      "events": [
-        {
-          "id": "8e6ce18820757555",
-          "slug": "bitflow",
-          "ts": "2026-12-31T20:03:01.352Z",
-          "kind": "activity",
-          "severity": "watch",
-          "message": "Bitflow weekly transactions −87.0% vs prior week",
-          "delta": -0.8695652173913043,
-          "impact": "Medium",
-          "reason": "Activity change detected"
-        }
-      ]
+      "events": []
     },
     {
       "slug": "granite",
@@ -8332,23 +8377,23 @@
       ],
       "hasCollateral": true,
       "metrics": {
-        "tvlUsd": 1187463.98814,
+        "tvlUsd": 1188086.57077,
         "borrowedUsd": null,
         "utilization": null,
-        "tvlChange24h": -0.7924970624311833,
-        "tvlChange7d": -0.792888366471909,
-        "tvlChange30d": -0.8041894039526083,
+        "tvlChange24h": -0.04493727369556611,
+        "tvlChange7d": -0.7946399450529031,
+        "tvlChange30d": -0.8044041468616973,
         "tx7d": 0,
         "uniqueSenders7d": 0,
         "activitySampled": false,
         "tokens": {
-          "STX": 38.61792,
-          "SBTC": 1153664.70204,
-          "AEUSDC": 33760.66818
+          "STX": 39.03744,
+          "SBTC": 1154288.89479,
+          "AEUSDC": 33758.63853
         },
         "tvlSource": "DefiLlama",
-        "tvlFetchedAt": "2026-12-31T19:58:05.545Z",
-        "tvlAsOf": "2026-12-31T19:10:23.000Z"
+        "tvlFetchedAt": "2027-01-01T07:10:30.146Z",
+        "tvlAsOf": "2027-01-01T06:09:23.000Z"
       },
       "dataQuality": {
         "excludedTvlPoints": 0,
@@ -8358,7 +8403,7 @@
       },
       "score": {
         "slug": "granite",
-        "computedAt": "2026-12-31T20:03:01.352Z",
+        "computedAt": "2027-01-01T07:14:48.311Z",
         "methodologyVersion": "1.0.0",
         "overall": 34,
         "band": "High",
@@ -8373,7 +8418,7 @@
                 "key": "depth",
                 "label": "Liquidity depth (TVL)",
                 "value": "$1.2M",
-                "raw": 1187463.98814,
+                "raw": 1188086.57077,
                 "score": 26.9,
                 "weight": 0.5,
                 "explanation": "Thin liquidity ($1.2M) limits exit capacity under stress."
@@ -8382,7 +8427,7 @@
                 "key": "trend30d",
                 "label": "30-day TVL trend",
                 "value": "-80.4%",
-                "raw": -0.8041894039526083,
+                "raw": -0.8044041468616973,
                 "score": 0,
                 "weight": 0.25,
                 "explanation": "TVL declined −80.4% over 30 days, signalling capital leaving."
@@ -8390,8 +8435,8 @@
               {
                 "key": "stability",
                 "label": "30-day stability (drawdown, volatility)",
-                "value": "dd 81.6% · vol 14.7%/d",
-                "raw": 0.8164740498584836,
+                "value": "dd 81.6% · vol 14.5%/d",
+                "raw": 0.816377763349398,
                 "score": 4.8,
                 "weight": 0.25,
                 "explanation": "A 82% drawdown inside 30 days shows unstable capital."
@@ -8500,7 +8545,7 @@
                 "key": "age",
                 "label": "Oldest tracked contract age",
                 "value": "16 months",
-                "raw": 16.442808094703608,
+                "raw": 16.458133842531755,
                 "score": 78,
                 "weight": 0.15,
                 "explanation": "Contracts have 16 months of production history."
@@ -8537,10 +8582,6 @@
       },
       "delta7d": -17,
       "tvlHistory": [
-        {
-          "date": "2026-10-03",
-          "tvlUsd": 7037800
-        },
         {
           "date": "2026-10-04",
           "tvlUsd": 7048599
@@ -8895,14 +8936,14 @@
         },
         {
           "date": "2026-12-31",
-          "tvlUsd": 1187463
+          "tvlUsd": 1243988
+        },
+        {
+          "date": "2027-01-01",
+          "tvlUsd": 1188086
         }
       ],
       "liquidityScoreHistory": [
-        {
-          "date": "2026-10-03",
-          "score": 64.1
-        },
         {
           "date": "2026-10-04",
           "score": 63.4
@@ -9257,6 +9298,10 @@
         },
         {
           "date": "2026-12-31",
+          "score": 14.9
+        },
+        {
+          "date": "2027-01-01",
           "score": 14.7
         }
       ],
@@ -10100,28 +10145,25 @@
           "activity": 11.8,
           "collateral": null,
           "transparency": 91.7
+        },
+        {
+          "date": "2027-01-01",
+          "overall": 34,
+          "liquidity": 14.7,
+          "activity": 11.8,
+          "collateral": null,
+          "transparency": 91.7
         }
       ],
       "events": [
         {
-          "id": "4d346aa781548767",
+          "id": "68042aa4726c5c1a",
           "slug": "granite",
-          "ts": "2026-12-31T20:03:01.352Z",
-          "kind": "score",
-          "severity": "alert",
-          "message": "Granite overall score down 17 points to 34",
-          "delta": -17,
-          "impact": "High",
-          "reason": "Composite score change"
-        },
-        {
-          "id": "f67cf7d478f515a4",
-          "slug": "granite",
-          "ts": "2026-12-31T20:03:01.352Z",
+          "ts": "2027-01-01T07:14:48.311Z",
           "kind": "liquidity",
           "severity": "alert",
-          "message": "Granite TVL −79.2% in 24h",
-          "delta": -0.7924970624311833,
+          "message": "Granite TVL −79.5% over 7 days",
+          "delta": -0.7946399450529031,
           "impact": "High",
           "reason": "TVL movement detected"
         }
@@ -10129,6 +10171,61 @@
     }
   ],
   "events": [
+    {
+      "id": "1cd95ff326238977",
+      "slug": "alex",
+      "ts": "2027-01-01T07:14:48.311Z",
+      "kind": "transparency",
+      "severity": "watch",
+      "message": "ALEX: 1 registered contract(s) not found on-chain",
+      "delta": 1,
+      "impact": "Medium",
+      "reason": "Registry drift detected"
+    },
+    {
+      "id": "68042aa4726c5c1a",
+      "slug": "granite",
+      "ts": "2027-01-01T07:14:48.311Z",
+      "kind": "liquidity",
+      "severity": "alert",
+      "message": "Granite TVL −79.5% over 7 days",
+      "delta": -0.7946399450529031,
+      "impact": "High",
+      "reason": "TVL movement detected"
+    },
+    {
+      "id": "94e3cc70feca0f1b",
+      "slug": "zest",
+      "ts": "2027-01-01T07:14:48.311Z",
+      "kind": "activity",
+      "severity": "watch",
+      "message": "Zest Protocol weekly transactions −42.1% vs prior week",
+      "delta": -0.42105263157894735,
+      "impact": "Medium",
+      "reason": "Activity change detected"
+    },
+    {
+      "id": "2c5523836ea1b2bb",
+      "slug": "zest",
+      "ts": "2027-01-01T07:14:48.311Z",
+      "kind": "liquidity",
+      "severity": "watch",
+      "message": "Zest Protocol TVL −19.7% over 7 days",
+      "delta": -0.19709206928507458,
+      "impact": "Medium",
+      "reason": "TVL movement detected"
+    },
+    {
+      "id": "7f9953bed201a0da",
+      "slug": "zest",
+      "ts": "2027-01-01T07:14:48.311Z",
+      "kind": "score",
+      "severity": "watch",
+      "message": "Zest Protocol overall score up 3 points to 64",
+      "delta": 3,
+      "impact": "Medium",
+      "reason": "Composite score change"
+    },
     {
       "id": "ce874c79dff53fe5",
       "slug": "alex",
@@ -11173,86 +11270,31 @@
       "delta": 7.333333333333334,
       "impact": "Medium",
       "reason": "Activity change detected"
-    },
-    {
-      "id": "77f9887ba815721b",
-      "slug": "zest",
-      "ts": "2026-12-11T15:25:47.153Z",
-      "kind": "score",
-      "severity": "watch",
-      "message": "Zest Protocol overall score up 3 points to 69",
-      "delta": 3,
-      "impact": "Medium",
-      "reason": "Composite score change"
-    },
-    {
-      "id": "dc8dba42bab489af",
-      "slug": "alex",
-      "ts": "2026-12-10T23:05:38.911Z",
-      "kind": "transparency",
-      "severity": "watch",
-      "message": "ALEX: 1 registered contract(s) not found on-chain",
-      "delta": 1,
-      "impact": "Medium",
-      "reason": "Registry drift detected"
-    },
-    {
-      "id": "c734a5a74f3149a4",
-      "slug": "alex",
-      "ts": "2026-12-10T03:20:42.535Z",
-      "kind": "liquidity",
-      "severity": "watch",
-      "message": "ALEX TVL −27.3% over 7 days",
-      "delta": -0.27343806826985817,
-      "impact": "Medium",
-      "reason": "TVL movement detected"
-    },
-    {
-      "id": "e0c2859012b91a8e",
-      "slug": "bitflow",
-      "ts": "2026-12-10T03:20:42.535Z",
-      "kind": "activity",
-      "severity": "watch",
-      "message": "Bitflow weekly transactions +139.2% vs prior week",
-      "delta": 1.3916083916083917,
-      "impact": "Medium",
-      "reason": "Activity change detected"
-    },
-    {
-      "id": "f7b5329d9d21ab56",
-      "slug": "bitflow",
-      "ts": "2026-12-10T03:20:42.535Z",
-      "kind": "liquidity",
-      "severity": "watch",
-      "message": "Bitflow TVL −19.1% over 7 days",
-      "delta": -0.19079766757378894,
-      "impact": "Medium",
-      "reason": "TVL movement detected"
     }
   ],
   "staking": {
     "source": "live",
-    "fetchedAt": "2026-12-31T20:03:01.352Z",
+    "fetchedAt": "2027-01-01T07:14:48.311Z",
     "stackedStx": 503346017.644042,
-    "stackedUsd": 88045285.40629582,
-    "stxPriceUsd": 0.17492,
-    "totalStxSupply": 1894337240.787439,
-    "pctSupplyStacked": 0.2657108812551301,
+    "stackedUsd": 90792044.62457937,
+    "stxPriceUsd": 0.180377,
+    "totalStxSupply": 1894468957.567879,
+    "pctSupplyStacked": 0.26569240716946774,
     "currentCycle": 150,
     "cycleLengthBlocks": 2100,
-    "blocksUntilNextCycle": 643,
-    "nextCycleEta": "2027-01-05T07:13:01.352Z",
+    "blocksUntilNextCycle": 559,
+    "nextCycleEta": "2027-01-05T04:24:48.311Z",
     "minThresholdStx": 50000,
     "totalSigners": 37,
-    "btcRewardPerBlockAvg": 0.0040595,
-    "btcYieldPerCycleEst": 8.119,
+    "btcRewardPerBlockAvg": 0.0040461,
+    "btcYieldPerCycleEst": 8.0922,
     "targetBtcApy": 0.03,
     "cumulativeBtcDistributed": 4224,
     "btcBonded": null,
     "bondPeriodBlocks": 25200,
     "programStatus": "PoX-5 bootstrap (Bitcoin Staking whitepaper, 2026-05-13)",
-    "liquidStackedUsd": 14307594.1952,
-    "stackingTvlUsd": 88045285.40629582,
+    "liquidStackedUsd": 14485421.9229,
+    "stackingTvlUsd": 90792044.62457937,
     "history": [
       {
         "cycle": 135,
